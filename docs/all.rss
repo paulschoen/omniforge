@@ -4,11 +4,35 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Fri, 27 Nov 2026 19:17:51 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 28 Nov 2026 19:35:32 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Saturday pre-orders – Enact the Great Plan]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/2ikxasp2/saturday-pre-orders-enact-the-great-plan</link>
+            <guid>2ikxasp2</guid>
+            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[New Seraphon are now available for pre-order.]]></description>
+            <category domain="pre-orders">Pre-orders</category>
+            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
+            <category domain="seraphon">Seraphon</category>
+            <category domain="black-library">Black Library</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/preorders-nov28-1-feature-syghukidyd.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[New Dawn of War IV trailer – and desk mat offer]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/p6yqw1br/new-dawn-of-war-iv-trailer-and-desk-mat-offer</link>
+            <guid>p6yqw1br</guid>
+            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Get your Dawn of War IV desk mat from your local Warhammer store.]]></description>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="video-games">Video Games</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/dow_gametrailer-nov23-1-feature-dlurh0gifn.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Hammer and Bolter: The Butcher's Nails – Launch Trailer | Warhammer+]]></title>
             <link>https://www.warhammer-community.com/en-gb/videos/wev6v3uh/hammer-and-bolter-the-butchers-nails-launch-trailer-warhammer</link>
@@ -253,28 +277,6 @@
             <category domain="videos">Videos</category>
             <category>videos</category>
             <enclosure url="https://assets.warhammer-community.com/dow4thumbnail-eqgbntjgkt.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[New Dawn of War IV trailer – and desk mat offer]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/p6yqw1br/new-dawn-of-war-iv-trailer-and-desk-mat-offer</link>
-            <guid>p6yqw1br</guid>
-            <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Get your Dawn of War IV desk mat from your local Warhammer store.]]></description>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="video-games">Video Games</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/dow_gametrailer-nov23-1-feature-dlurh0gifn.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Bretonnians return at full tilt for Warhammer: The Old World]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/c89qfbhj/bretonnians-return-at-full-tilt-for-warhammer-the-old-world</link>
-            <guid>c89qfbhj</guid>
-            <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Ride out for the lady with the Army Reinforcement Set.]]></description>
-            <category domain="model-reveal">Model Reveal</category>
-            <category domain="warhammer-the-old-world">Warhammer: The Old World</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/1-feature-pluzlz3spf.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
