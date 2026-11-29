@@ -4,11 +4,26 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Sat, 28 Nov 2026 19:35:32 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 18:26:16 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Sunday Preview – The Legion of the Damned materialise for Kill Team]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/kj2ljibq/sunday-preview-the-legion-of-the-damned-materialise-for-kill-team</link>
+            <guid>kj2ljibq</guid>
+            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Spectral Space Marines, brutal Nobz, and the terrifying Red Terror go on pre-order next week.]]></description>
+            <category domain="sunday-preview">Sunday preview</category>
+            <category domain="kill-team">Kill Team</category>
+            <category domain="blood-bowl">Blood Bowl</category>
+            <category domain="warhammer-the-old-world">Warhammer: The Old World</category>
+            <category domain="white-dwarf">White Dwarf</category>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/sundaypreview-nov29-1-feature-rujg82xrca.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Saturday pre-orders – Enact the Great Plan]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/2ikxasp2/saturday-pre-orders-enact-the-great-plan</link>
@@ -266,17 +281,6 @@
             <category domain="rumour-engine">Rumour Engine</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/rumourengine-nov24-1-feature-hvr105j4jx.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Dawn of War IV Commander Edition Launch Trailer | Warhammer 40,000]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/ga7ilin8/dawn-of-war-iv-commander-edition-launch-trailer-warhammer-40000</link>
-            <guid>ga7ilin8</guid>
-            <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[On Kronus, war never ends. For commanders, the battle begins three days early.]]></description>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="videos">Videos</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/dow4thumbnail-eqgbntjgkt.png" length="0" type="image/png"/>
         </item>
     </channel>
 </rss>
