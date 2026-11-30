@@ -4,11 +4,56 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Mon, 30 Nov 2026 12:58:56 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 23:01:34 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Warhammer 40,000: Dawn of War IV makes planetfall]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall</link>
+            <guid>r9tlba19</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Return to Kronus with the Commander Edition of Dawn of War IV.]]></description>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="video-games">Video Games</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/dow4_launch-nov30-1-feature-i4rgcbpeyr.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Warhammer 40,000: Dawn of War IV Launch Trailer]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/ywazys4u/warhammer-40000-dawn-of-war-iv-launch-trailer</link>
+            <guid>ywazys4u</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[On December 3rd, war returns to Kronus as the long-awaited next instalment in the Dawn of War franchise launches worldwide.]]></description>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="video-games">Video Games</category>
+            <category domain="videos">Videos</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/dawn-of-war-thumbnail-mxvqzjlirt.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[New Seeker Elite strike in the Age of Darkness]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/et7nvyok/new-seeker-elite-strike-in-the-age-of-darkness</link>
+            <guid>et7nvyok</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[New plastic miniatures revealed for Warhammer: The Horus Heresy, along with the next Journal Tactica.]]></description>
+            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
+            <category domain="model-reveal">Model Reveal</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/thh-1-feature-32kh0ahike.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Predator Executioners join epic scale battles]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/pmggehm9/predator-executioners-join-epic-scale-battles</link>
+            <guid>pmggehm9</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Wipe out entire squads with fusilades of searing plasma in your games of Legions Imperialis.]]></description>
+            <category domain="legions-imperialis">Legions Imperialis</category>
+            <category domain="model-reveal">Model Reveal</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/li-1-feature-hghsqr8ezm.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Add to your coin collection in-store this December]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/y0d8ssi2/add-to-your-coin-collection-in-store-this-december</link>
@@ -240,47 +285,6 @@
             <category domain="videos">Videos</category>
             <category>videos</category>
             <enclosure url="https://assets.warhammer-community.com/bn-thumbnail-en-8wixtghlgy.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Warhammer Academy November content drop]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/xa8sbhq3/warhammer-academy-november-content-drop</link>
-            <guid>xa8sbhq3</guid>
-            <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[See what new videos will be appearing on your playlists.]]></description>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/whacademyupdate-nov24-1-feature-quwbhcyd8h.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[New Seraphon warscrolls put astral power into your hands]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/kwjy6nsn/new-seraphon-warscrolls-put-astral-power-into-your-hands</link>
-            <guid>kwjy6nsn</guid>
-            <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[See what the new skink character can do in your games of Warhammer Age of Sigmar.]]></description>
-            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
-            <category domain="seraphon">Seraphon</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/aos_seraunitrules-nov24-1-feature-ik5s4r85ow.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Scribes and Scriveners talks to Chris Wraight | Warhammer+]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/o604qws0/scribes-and-scriveners-talks-to-chris-wraight-warhammer</link>
-            <guid>o604qws0</guid>
-            <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Scribes and Scriveners talks to Chris Wraight about his process and back catalogue on Warhammer+ this week! Watch it now on Warhammer TV: https://ow.ly/8Cl65109gQJ]]></description>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="videos">Videos</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/scribes-and-scriveners-thumbnail-tpnze5dkaz.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The Butcher’s Nails shreds its way onto Warhammer TV]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/hyy6hzl3/the-butchers-nails-shreds-its-way-onto-warhammer-tv</link>
-            <guid>hyy6hzl3</guid>
-            <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Blood for the Blood God! Plus, authors, a quiz, and a bitter rivalry reignited on Battle Report.]]></description>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/whplus-nov24-1-feature-qwucwzkqe9.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
