@@ -4,11 +4,21 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Sun, 29 Nov 2026 18:26:16 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 12:58:56 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Add to your coin collection in-store this December]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/y0d8ssi2/add-to-your-coin-collection-in-store-this-december</link>
+            <guid>y0d8ssi2</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Two coins, festive activities, and more available across Warhammer stores.]]></description>
+            <category domain="store-news">Store News</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/retail_nov30-1-feature-z3p96ehlvd.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Sunday Preview – The Legion of the Damned materialise for Kill Team]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/kj2ljibq/sunday-preview-the-legion-of-the-damned-materialise-for-kill-team</link>
@@ -271,16 +281,6 @@
             <category domain="warhammer-plus">Warhammer Plus</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/whplus-nov24-1-feature-qwucwzkqe9.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The Rumour Engine – 24th of November]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/td7byi5c/the-rumour-engine-24th-of-november</link>
-            <guid>td7byi5c</guid>
-            <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[What could it be?]]></description>
-            <category domain="rumour-engine">Rumour Engine</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/rumourengine-nov24-1-feature-hvr105j4jx.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
