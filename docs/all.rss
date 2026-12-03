@@ -4,11 +4,75 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Wed, 02 Dec 2026 01:17:27 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 01:38:57 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Christmas Countdown 2: Ogor Mawtribes hear the Warcry]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/3y4yih4e/christmas-countdown-2-ogor-mawtribes-hear-the-warcry</link>
+            <guid>3y4yih4e</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The Ogor Mawtribes bring their hunger to the Warhammer Age of Sigmar skirmish game.]]></description>
+            <category domain="warcry">Warcry</category>
+            <category domain="downloads">Downloads</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdown2-1-feature-xajduzxfpk.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Vote for your Black Library Book of the Year 2026]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/52rpxczv/vote-for-your-black-library-book-of-the-year-2026</link>
+            <guid>52rpxczv</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Which one will you pick?]]></description>
+            <category domain="black-library">Black Library</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/bl_bookoftheyear2026-dec02-1-feature-pwfzwoyycy.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Ork Nobz prove might makes right in Kill Team]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/afnjkr7i/ork-nobz-prove-might-makes-right-in-kill-team</link>
+            <guid>afnjkr7i</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Be the biggest, hardest git around with new Ork rules.]]></description>
+            <category domain="kill-team">Kill Team</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_nobzfocus-dec02-1-feature-kcsvs7xdtf.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Win a gaming PC with Warhammer+ and Dawn of War IV]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/dmqftfms/win-a-gaming-pc-with-warhammer-and-dawn-of-war-iv</link>
+            <guid>dmqftfms</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Details on the epic prize draw, and a look at the upcoming shows on Warhammer TV.]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/whplus-dec02-1-feature-g8lenjnhkb.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Get ready for the World Championships of Warhammer]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/eyneii7x/get-ready-for-the-world-championships-of-warhammer</link>
+            <guid>eyneii7x</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The World Championships of Warhammer kicks off in Barcelona on the 3rd December, and we’re bringing you all the action.]]></description>
+            <category domain="world-championships-of-warhammer">World Championships of Warhammer</category>
+            <category domain="events">Events</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/featuredevents_worldchamps2026_nov2026-wgurrk8dpk.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Kill Team rules update – December 2026]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/nvmk1oyg/the-kill-team-rules-update-december-2026</link>
+            <guid>nvmk1oyg</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[See the latest adjustments for your favourite kill teams.]]></description>
+            <category domain="kill-team">Kill Team</category>
+            <category domain="downloads">Downloads</category>
+            <category domain="interviews">Interviews</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_update-dec02-1-feature-rcafp16rhj.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Christmas Countdown 1: Realm of Silence extract]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/uizci64j/christmas-countdown-1-realm-of-silence-extract</link>
@@ -211,75 +275,6 @@
             <category domain="events">Events</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/worldchamps_aosstats-nov26-1-feature-xyw2qt70ja.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[New Army Painting Tool in Warhammer 40,000: Dawn of War IV]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/lrra1ryu/new-army-painting-tool-in-warhammer-40000-dawn-of-war-iv</link>
-            <guid>lrra1ryu</guid>
-            <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Bring your forces to life with the new army painting feature in Dawn of War IV. Customise your troops, emulate classic schemes or bring your own heraldry to the war-torn battlefields of Kronus.]]></description>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="video-games">Video Games</category>
-            <category domain="videos">Videos</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/dawnofwar-painterguide-thumbnail-txzoyipt2x.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Show your true colours in Dawn of War IV]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/zpan8d3y/show-your-true-colours-in-dawn-of-war-iv</link>
-            <guid>zpan8d3y</guid>
-            <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Design your dream power armour before you head off to fight on Kronus.]]></description>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="video-games">Video Games</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/dow_armypainter-nov26-1-feature-awlkbvrjb8.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The National Tournament Series heads to Newcastle]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/nyskdlhf/the-national-tournament-series-heads-to-newcastle</link>
-            <guid>nyskdlhf</guid>
-            <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Plus, learn more about painting workshops in Palm Springs and Liverpool.]]></description>
-            <category domain="events">Events</category>
-            <category domain="warhammer-open-series">Warhammer Open Series</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/events-nov26-1-feature-wp41yth0tf.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Battle Report – Death in the Zone Mortalis | Warhammer+]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/cm0y44lu/battle-report-death-in-the-zone-mortalis-warhammer</link>
-            <guid>cm0y44lu</guid>
-            <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Things get fiery when the Salamanders and the Word Bearers face off in the claustrophobic, obstacle-strewn confines of Zone Mortalis.]]></description>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="videos">Videos</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/battlereport_thehotrusheresy_thumb-o2cbayhmrj.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Deathwatch and Mortifactors headline new Space Marine 2 update]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/2zhyknfw/deathwatch-and-mortifactors-headline-new-space-marine-2-update</link>
-            <guid>2zhyknfw</guid>
-            <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[New free cosmetics and a reworked Vanguard class arrive for the Warhammer 40,000 video game.]]></description>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="space-marines">Space Marines</category>
-            <category domain="video-games">Video Games</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/sm2_update-nov24-1-feature-ojhkwsbl9w.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Warhammer 40,000 stats at a glance – World Championships of Warhammer 2026]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/sozb6fcs/warhammer-40000-stats-at-a-glance-world-championships-of-warhammer-2026</link>
-            <guid>sozb6fcs</guid>
-            <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[See which factions will be most popular in Barcelona next week.]]></description>
-            <category domain="world-championships-of-warhammer">World Championships of Warhammer</category>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="events">Events</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/worldchamps_40kstats-nov25-1-feature-znan2rbt8p.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
