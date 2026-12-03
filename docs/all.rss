@@ -4,11 +4,22 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Thu, 03 Dec 2026 01:38:57 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 12:11:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[World Championships of Warhammer 2026: LIVE UPDATES]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/ctf4bmro/world-championships-of-warhammer-2026-live-updates</link>
+            <guid>ctf4bmro</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Follow along with all of the action from Warhammer's ultimate tournament in Barcelona]]></description>
+            <category domain="world-championships-of-warhammer">World Championships of Warhammer</category>
+            <category domain="events">Events</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/worldchamps2026_liveblog-dec03-1-feature-5che6l5zr4.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Christmas Countdown 2: Ogor Mawtribes hear the Warcry]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/3y4yih4e/christmas-countdown-2-ogor-mawtribes-hear-the-warcry</link>
@@ -74,6 +85,17 @@
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_update-dec02-1-feature-rcafp16rhj.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
+            <title><![CDATA[Discover Warhammer Age of Sigmar Now on Warhammer Academy]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/xjny40dm/discover-warhammer-age-of-sigmar-now-on-warhammer-academy</link>
+            <guid>xjny40dm</guid>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[GREAT NEWS: Warhammer Age of Sigmar is now live on Warhammer Academy with more than 100 videos! Take your guided first steps into the Mortal Realms now]]></description>
+            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
+            <category domain="videos">Videos</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/academy-aos-launch_thumbnail_16x9-lyjr5xzejt.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Christmas Countdown 1: Realm of Silence extract]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/uizci64j/christmas-countdown-1-realm-of-silence-extract</link>
             <guid>uizci64j</guid>
@@ -93,6 +115,17 @@
             <description><![CDATA[Choose your favourite to be in with a chance of winning a VIP trip to Warhammer World.]]></description>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/moty-dec01-1-feature-4wcaxwsly7.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Deep Strike: The Butcher's Nails | Warhammer+]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/zyftchyc/deep-strike-the-butchers-nails-warhammer</link>
+            <guid>zyftchyc</guid>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Go behind the scenes of Hammer and Bolter: The Butcher’s Nails with Wade from the Warhammer Studio and Nathaniel from motion capture specialists Lucky13Action to discuss the background to and making of this brutal animation.]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="videos">Videos</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/thumbnail-butchers-nails-u1cs9pdtdh.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[Legion of the Damned rules in Kill Team]]></title>
@@ -242,39 +275,6 @@
             <category domain="world-eaters">World Eaters</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/butchersnails-nov27-1-feature-bsikvdqgkz.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Warhammer Christmas 2026 shipping dates – Get your orders in on time]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/jnxeyhvo/warhammer-christmas-2026-shipping-dates-get-your-orders-in-on-time</link>
-            <guid>jnxeyhvo</guid>
-            <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[See what date you need to order by to get your Warhammer for the big day.]]></description>
-            <category domain="store-news">Store News</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/shippingdeadlines-nov25-1-feature-cow32s1ggl.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Chronicles of Ruin – Deadly Premonitions]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/veeblffi/chronicles-of-ruin-deadly-premonitions</link>
-            <guid>veeblffi</guid>
-            <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Read some free Warhammer Age of Sigmar fiction about the Seraphon.]]></description>
-            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
-            <category domain="seraphon">Seraphon</category>
-            <category domain="fiction">Fiction</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/aos_serafiction-nov27-1-feature-zbpdnunphk.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Warhammer Age of Sigmar in numbers – World Championships of Warhammer 2026]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/ftqficlx/warhammer-age-of-sigmar-in-numbers-world-championships-of-warhammer-2026</link>
-            <guid>ftqficlx</guid>
-            <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-            <category domain="world-championships-of-warhammer">World Championships of Warhammer</category>
-            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
-            <category domain="events">Events</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/worldchamps_aosstats-nov26-1-feature-xyw2qt70ja.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
