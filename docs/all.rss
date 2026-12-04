@@ -4,11 +4,54 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Thu, 03 Dec 2026 12:11:14 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 03:56:58 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Painting Desk: Albert Moreto Font – Part Two | Warhammer+]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/vbvzng2t/painting-desk-alberto-moreto-font-part-two-warhammer</link>
+            <guid>vbvzng2t</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="videos">Videos</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/painting_desk02_thumb-5qyhrikynr.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Christmas Countdown 3: The Sweetest Meat]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/veupcyt7/christmas-countdown-3-the-sweetest-meat</link>
+            <guid>veupcyt7</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Enjoy a free Warhammer Age of Sigmar short story.]]></description>
+            <category domain="ogor-mawtribes">Ogor Mawtribes</category>
+            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
+            <category domain="fiction">Fiction</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdown3-1-feature-px7u6dbon4.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Damned Legionnaires fire into the fray]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/y7ue3ict/damned-legionnaires-fire-into-the-fray</link>
+            <guid>y7ue3ict</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Add the new spectral Space Marines to your army in Warhammer 40,000.]]></description>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="space-marines">Space Marines</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/40k_lotdrules-dec03-1-feature-pwnkd6mkqf.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Inside White Dwarf 531 – A Tale of…EIGHT Warlords?]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/vmjnenme/inside-white-dwarf-531-a-tale-ofeight-warlords</link>
+            <guid>vmjnenme</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Get your first look inside December’s issue of the official Warhammer magazine.]]></description>
+            <category domain="white-dwarf">White Dwarf</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/wd530-nov30-1-feature-unsjckyo2k.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[World Championships of Warhammer 2026: LIVE UPDATES]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/ctf4bmro/world-championships-of-warhammer-2026-live-updates</link>
@@ -225,56 +268,6 @@
             <category domain="warhammer-plus">Warhammer Plus</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/sundaypreview-nov29-1-feature-rujg82xrca.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Saturday pre-orders – Enact the Great Plan]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/2ikxasp2/saturday-pre-orders-enact-the-great-plan</link>
-            <guid>2ikxasp2</guid>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[New Seraphon are now available for pre-order.]]></description>
-            <category domain="pre-orders">Pre-orders</category>
-            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
-            <category domain="seraphon">Seraphon</category>
-            <category domain="black-library">Black Library</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/preorders-nov28-1-feature-syghukidyd.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[New Dawn of War IV trailer – and desk mat offer]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/p6yqw1br/new-dawn-of-war-iv-trailer-and-desk-mat-offer</link>
-            <guid>p6yqw1br</guid>
-            <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Get your Dawn of War IV desk mat from your local Warhammer store.]]></description>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="video-games">Video Games</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/dow_gametrailer-nov23-1-feature-dlurh0gifn.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Hammer and Bolter: The Butcher's Nails – Launch Trailer | Warhammer+]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/wev6v3uh/hammer-and-bolter-the-butchers-nails-launch-trailer-warhammer</link>
-            <guid>wev6v3uh</guid>
-            <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The Butcher’s Nails follows the blood-spattered exploits of a World Eaters Berzerker as he joins the assault on an Imperial-held bastion.]]></description>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="videos">Videos</category>
-            <category domain="animations">Animations</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/butcher-s-nails-ep-trailer-sx3onu3rh8.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Watch The Butcher’s Nails now]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/2kmzjoy4/watch-the-butchers-nails-now</link>
-            <guid>2kmzjoy4</guid>
-            <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The new Warhammer 40,000 animation has dropped on Warhammer TV.]]></description>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="animations">Animations</category>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="chaos-space-marines">Chaos Space Marines</category>
-            <category domain="world-eaters">World Eaters</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/butchersnails-nov27-1-feature-bsikvdqgkz.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
