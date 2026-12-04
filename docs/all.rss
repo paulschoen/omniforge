@@ -4,11 +4,43 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Fri, 04 Dec 2026 14:22:17 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 18:35:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Christmas Countdown 4: Herald of the Horned Rat extract]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/7igu68li/christmas-countdown-4-herald-of-the-horned-rat-extract</link>
+            <guid>7igu68li</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Enjoy a free chapter from the new Warhammer Age of Sigmar book, yes-yes!]]></description>
+            <category domain="black-library">Black Library</category>
+            <category domain="skaven">Skaven</category>
+            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdown4-1-feature-eoqmke5mbp.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Christmas Countdown Hub]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub</link>
+            <guid>ogtgmzmn</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[All of the festive goodies in one place]]></description>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdownhub-dec04-1-feature-ofgfujziij.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Just Another Kill Team Podcast chat Armageddon]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/1ddtlkam/just-another-kill-team-podcast-chat-armageddon</link>
+            <guid>1ddtlkam</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[We get some top tips on the new Legion of the Damned and Ork Nobz kill teams.]]></description>
+            <category domain="kill-team">Kill Team</category>
+            <category domain="interviews">Interviews</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_inflarma-dec04-1-feature-qj874nicqe.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Shake up your games with Kill Team Approved Ops 2026]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/kgxjgcwa/shake-up-your-games-with-kill-team-approved-ops-2026</link>
@@ -229,40 +261,6 @@
             <category domain="video-games">Video Games</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/dow4_launch-nov30-1-feature-i4rgcbpeyr.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Warhammer 40,000: Dawn of War IV Launch Trailer]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/ywazys4u/warhammer-40000-dawn-of-war-iv-launch-trailer</link>
-            <guid>ywazys4u</guid>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[On December 3rd, war returns to Kronus as the long-awaited next instalment in the Dawn of War franchise launches worldwide.]]></description>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="video-games">Video Games</category>
-            <category domain="videos">Videos</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/dawn-of-war-thumbnail-mxvqzjlirt.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[New Seeker Elite strike in the Age of Darkness]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/et7nvyok/new-seeker-elite-strike-in-the-age-of-darkness</link>
-            <guid>et7nvyok</guid>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[New plastic miniatures revealed for Warhammer: The Horus Heresy, along with the next Journal Tactica.]]></description>
-            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
-            <category domain="model-reveal">Model Reveal</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/thh-1-feature-32kh0ahike.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Predator Executioners join epic scale battles]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/pmggehm9/predator-executioners-join-epic-scale-battles</link>
-            <guid>pmggehm9</guid>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Wipe out entire squads with fusilades of searing plasma in your games of Legions Imperialis.]]></description>
-            <category domain="legions-imperialis">Legions Imperialis</category>
-            <category domain="model-reveal">Model Reveal</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/li-1-feature-hghsqr8ezm.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
