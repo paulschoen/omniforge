@@ -4,11 +4,31 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Fri, 04 Dec 2026 03:56:58 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 14:22:17 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Shake up your games with Kill Team Approved Ops 2026]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/kgxjgcwa/shake-up-your-games-with-kill-team-approved-ops-2026</link>
+            <guid>kgxjgcwa</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Get a first look at new missions and rules.]]></description>
+            <category domain="kill-team">Kill Team</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_approps-dec04-1-feature-ljlk2kdwtx.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Warhammer art through the years: Armageddon and the Legion of the Damned]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/nma5xjay/warhammer-art-through-the-years-armageddon-and-the-legion-of-the-damned</link>
+            <guid>nma5xjay</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[We’ve headed back to the notorious planet for some classic artwork.]]></description>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/armageddonart-dec04-1-feature-ttw8nqd4nn.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Painting Desk: Albert Moreto Font – Part Two | Warhammer+]]></title>
             <link>https://www.warhammer-community.com/en-gb/videos/vbvzng2t/painting-desk-alberto-moreto-font-part-two-warhammer</link>
@@ -243,31 +263,6 @@
             <category domain="model-reveal">Model Reveal</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/li-1-feature-hghsqr8ezm.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Add to your coin collection in-store this December]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/y0d8ssi2/add-to-your-coin-collection-in-store-this-december</link>
-            <guid>y0d8ssi2</guid>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Two coins, festive activities, and more available across Warhammer stores.]]></description>
-            <category domain="store-news">Store News</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/retail_nov30-1-feature-z3p96ehlvd.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Sunday Preview – The Legion of the Damned materialise for Kill Team]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/kj2ljibq/sunday-preview-the-legion-of-the-damned-materialise-for-kill-team</link>
-            <guid>kj2ljibq</guid>
-            <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Spectral Space Marines, brutal Nobz, and the terrifying Red Terror go on pre-order next week.]]></description>
-            <category domain="sunday-preview">Sunday preview</category>
-            <category domain="kill-team">Kill Team</category>
-            <category domain="blood-bowl">Blood Bowl</category>
-            <category domain="warhammer-the-old-world">Warhammer: The Old World</category>
-            <category domain="white-dwarf">White Dwarf</category>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/sundaypreview-nov29-1-feature-rujg82xrca.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
