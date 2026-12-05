@@ -4,11 +4,24 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Sat, 05 Dec 2026 17:46:57 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 18:34:12 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Saturday Pre-orders – Head behind enemy lines on Armageddon]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/ol3lyoln/saturday-pre-orders-head-behind-enemy-lines-on-armageddon</link>
+            <guid>ol3lyoln</guid>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Grab new Kill Team pre-orders and a selection of classic kits.]]></description>
+            <category domain="kill-team">Kill Team</category>
+            <category domain="blood-bowl">Blood Bowl</category>
+            <category domain="warhammer-the-old-world">Warhammer: The Old World</category>
+            <category domain="pre-orders">Pre-orders</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/preorders-dec05-1-feature-fjwwnpxzmo.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Christmas Countdown 5: Ashes of the Imperium extract]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/wihxjoev/christmas-countdown-5-ashes-of-the-imperium-extract</link>
@@ -251,16 +264,6 @@
             <description><![CDATA[More than 100 new Warhammer Age of Sigmar videos are now available!]]></description>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/whacademy_aos-dec01-1-feature-nrbb13wxcz.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The Rumour Engine – 1st of December]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/zwneiwb2/the-rumour-engine-1st-of-december</link>
-            <guid>zwneiwb2</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[What could it be?]]></description>
-            <category domain="rumour-engine">Rumour Engine</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/rumourengine-dec01-1-feature-hq2undmhq1.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
