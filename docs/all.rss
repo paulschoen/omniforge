@@ -4,11 +4,33 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Fri, 04 Dec 2026 18:35:15 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 17:46:57 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Christmas Countdown 5: Ashes of the Imperium extract]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/wihxjoev/christmas-countdown-5-ashes-of-the-imperium-extract</link>
+            <guid>wihxjoev</guid>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Enjoy a free chapter from the first book in the Scouring series.]]></description>
+            <category domain="black-library">Black Library</category>
+            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdown5-1-feature-4bxonj1bqd.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[World Championships of Warhammer 2026: LIVE UPDATES]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/ctf4bmro/world-championships-of-warhammer-2026-live-updates</link>
+            <guid>ctf4bmro</guid>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Follow along with all of the action from Warhammer's ultimate tournament in Barcelona]]></description>
+            <category domain="world-championships-of-warhammer">World Championships of Warhammer</category>
+            <category domain="events">Events</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/worldchamps2026_liveblog-dec03-1-feature-5che6l5zr4.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Christmas Countdown 4: Herald of the Horned Rat extract]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/7igu68li/christmas-countdown-4-herald-of-the-horned-rat-extract</link>
@@ -103,17 +125,6 @@
             <category domain="white-dwarf">White Dwarf</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/wd530-nov30-1-feature-unsjckyo2k.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[World Championships of Warhammer 2026: LIVE UPDATES]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/ctf4bmro/world-championships-of-warhammer-2026-live-updates</link>
-            <guid>ctf4bmro</guid>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Follow along with all of the action from Warhammer's ultimate tournament in Barcelona]]></description>
-            <category domain="world-championships-of-warhammer">World Championships of Warhammer</category>
-            <category domain="events">Events</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/worldchamps2026_liveblog-dec03-1-feature-5che6l5zr4.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[Christmas Countdown 2: Ogor Mawtribes hear the Warcry]]></title>
@@ -250,17 +261,6 @@
             <category domain="rumour-engine">Rumour Engine</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/rumourengine-dec01-1-feature-hq2undmhq1.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Warhammer 40,000: Dawn of War IV makes planetfall]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall</link>
-            <guid>r9tlba19</guid>
-            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Return to Kronus with the Commander Edition of Dawn of War IV.]]></description>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="video-games">Video Games</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/dow4_launch-nov30-1-feature-i4rgcbpeyr.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
