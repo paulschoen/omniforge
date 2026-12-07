@@ -4,11 +4,80 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Sun, 06 Dec 2026 18:26:34 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 22:31:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Warhammer 40,000: December Core Rules updates this week]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/1hsti6ax/warhammer-40000-december-core-rules-updates-this-week</link>
+            <guid>1hsti6ax</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The December update is coming – here are some of the really important bits.]]></description>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="downloads">Downloads</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/40k_corerulesupdate-dec07-1-feature-yzao0dy9ha.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Christmas Countdown 7: Throne Questoris extract]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/3izmvmga/christmas-countdown-7-throne-questoris-extract</link>
+            <guid>3izmvmga</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Enjoy a free chapter from the recent Warhammer 40,000 novel.]]></description>
+            <category domain="black-library">Black Library</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown7-1-feature-uhbix7mcpb.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[REVEALED – New Officio Assassinorum agents sighted]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/qzu0l9zw/revealed-new-officio-assassinorum-agents-sighted</link>
+            <guid>qzu0l9zw</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A deadly duo emerges from the shadows.]]></description>
+            <category domain="model-reveal">Model Reveal</category>
+            <category domain="imperial-agents">Imperial Agents</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="black-library">Black Library</category>
+            <category domain="warhammer-world">Warhammer World</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/1-feature-3ayc06rln1.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[New edition of Legions Imperialis makes epic-scale warfare even more epic]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/7ac1tz0x/new-edition-of-legions-imperialis-makes-epic-scale-warfare-even-more-epic</link>
+            <guid>7ac1tz0x</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Get your first look at the new core set for Legions Imperialis second edition.]]></description>
+            <category domain="model-reveal">Model Reveal</category>
+            <category domain="legions-imperialis">Legions Imperialis</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/1-feature-k4ycjrh4qu.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[New Warriors of Minas Tirith™ revealed!]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/08u40oai/new-warriors-of-minas-tirithtm-revealed</link>
+            <guid>08u40oai</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Reinforcements are on the way for the defenders of Gondor.]]></description>
+            <category domain="model-reveal">Model Reveal</category>
+            <category domain="middle-earth-strategy-battle-game">Middle-earth™ Strategy Battle Game</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/1-feature-q2vjfefs11.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[World Championships of Warhammer 2026 – Round-up]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/4nfyexth/world-championships-of-warhammer-2026-round-up</link>
+            <guid>4nfyexth</guid>
+            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The World Championships of Warhammer 2026 has come to a close. Take a look back at all the action, and see who took the the World Championship title in Warhammer 40,000, Warhammer Age of Sigmar, Kill Team and Warhammer Underworlds in our live blog]]></description>
+            <category domain="world-championships-of-warhammer">World Championships of Warhammer</category>
+            <category domain="videos">Videos</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/world-championships-of-warhammer-round-up-thumbnail-3zvibn6myo.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Sunday Preview – Get ready for Christmas]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/ghmltm2m/sunday-preview-get-ready-for-christmas</link>
@@ -67,6 +136,17 @@
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdown5-1-feature-4bxonj1bqd.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
+            <title><![CDATA[World Championships of Warhammer 2026 – Army Showcase]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/x0gbbzn3/world-championships-of-warhammer-2026-army-showcase</link>
+            <guid>x0gbbzn3</guid>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Get a look at the fantastic armies on display at the World Championships of Warhammer in Barcelona]]></description>
+            <category domain="world-championships-of-warhammer">World Championships of Warhammer</category>
+            <category domain="videos">Videos</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/worldchamps_thumbnail-lgggluvio6.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Christmas Countdown 4: Herald of the Horned Rat extract]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/7igu68li/christmas-countdown-4-herald-of-the-horned-rat-extract</link>
             <guid>7igu68li</guid>
@@ -117,6 +197,20 @@
             <category domain="warhammer-40000">Warhammer 40,000</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/armageddonart-dec04-1-feature-ttw8nqd4nn.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Warhammer Age of Sigmar: Deathmaster – KILL-SLAYS Trailer]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/dcfnvuus/warhammer-age-of-sigmar-deathmaster-kill-slays-trailer</link>
+            <guid>dcfnvuus</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[As a cunning Skaven assassin, Vihneek must use every trick at his disposal to survive and eliminate his targets. Sneak past enemies undetected, strike from the shadows and, when stealth is no longer an option, unleash a brutal assault as a last resort. 
+This new gameplay trailer puts Vihneek’s lethal side in the spotlight, showcasing his deadly arsenal, environmental opportunities and ruthless combat skills.
+Warhammer Age of Sigmar: Deathmaster is coming in 2027 on PC, PlayStation 5, Xbox Series X|S & Nintendo Switch 2.]]></description>
+            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
+            <category domain="videos">Videos</category>
+            <category domain="video-games">Video Games</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/deathmaster_trailer_thumbnail_16_9-kjlijvkljy.png" length="0" type="image/png"/>
         </item>
         <item>
             <title><![CDATA[Painting Desk: Albert Moreto Font – Part Two | Warhammer+]]></title>
@@ -181,92 +275,6 @@
             <category domain="black-library">Black Library</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/bl_bookoftheyear2026-dec02-1-feature-pwfzwoyycy.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Ork Nobz prove might makes right in Kill Team]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/afnjkr7i/ork-nobz-prove-might-makes-right-in-kill-team</link>
-            <guid>afnjkr7i</guid>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Be the biggest, hardest git around with new Ork rules.]]></description>
-            <category domain="kill-team">Kill Team</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_nobzfocus-dec02-1-feature-kcsvs7xdtf.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Win a gaming PC with Warhammer+ and Dawn of War IV]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/dmqftfms/win-a-gaming-pc-with-warhammer-and-dawn-of-war-iv</link>
-            <guid>dmqftfms</guid>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Details on the epic prize draw, and a look at the upcoming shows on Warhammer TV.]]></description>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/whplus-dec02-1-feature-g8lenjnhkb.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Get ready for the World Championships of Warhammer]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/eyneii7x/get-ready-for-the-world-championships-of-warhammer</link>
-            <guid>eyneii7x</guid>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The World Championships of Warhammer kicks off in Barcelona on the 3rd December, and we’re bringing you all the action.]]></description>
-            <category domain="world-championships-of-warhammer">World Championships of Warhammer</category>
-            <category domain="events">Events</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-23-11/featuredevents_worldchamps2026_nov2026-wgurrk8dpk.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The Kill Team rules update – December 2026]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/nvmk1oyg/the-kill-team-rules-update-december-2026</link>
-            <guid>nvmk1oyg</guid>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[See the latest adjustments for your favourite kill teams.]]></description>
-            <category domain="kill-team">Kill Team</category>
-            <category domain="downloads">Downloads</category>
-            <category domain="interviews">Interviews</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_update-dec02-1-feature-rcafp16rhj.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Discover Warhammer Age of Sigmar Now on Warhammer Academy]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/xjny40dm/discover-warhammer-age-of-sigmar-now-on-warhammer-academy</link>
-            <guid>xjny40dm</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[GREAT NEWS: Warhammer Age of Sigmar is now live on Warhammer Academy with more than 100 videos! Take your guided first steps into the Mortal Realms now]]></description>
-            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
-            <category domain="videos">Videos</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/academy-aos-launch_thumbnail_16x9-lyjr5xzejt.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 1: Realm of Silence extract]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/uizci64j/christmas-countdown-1-realm-of-silence-extract</link>
-            <guid>uizci64j</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Enjoy a free chapter from the Death Guard novel.]]></description>
-            <category domain="black-library">Black Library</category>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="death-guard">Death Guard</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdown1-1-feature-ni9ss4zlvu.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Miniature of the Year 2026: Vote and win!]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/szotpwwx/miniature-of-the-year-2026-vote-and-win</link>
-            <guid>szotpwwx</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Choose your favourite to be in with a chance of winning a VIP trip to Warhammer World.]]></description>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/moty-dec01-1-feature-4wcaxwsly7.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Deep Strike: The Butcher's Nails | Warhammer+]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/zyftchyc/deep-strike-the-butchers-nails-warhammer</link>
-            <guid>zyftchyc</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Go behind the scenes of Hammer and Bolter: The Butcher’s Nails with Wade from the Warhammer Studio and Nathaniel from motion capture specialists Lucky13Action to discuss the background to and making of this brutal animation.]]></description>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="videos">Videos</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/thumbnail-butchers-nails-u1cs9pdtdh.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
