@@ -4,11 +4,64 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Mon, 07 Dec 2026 22:31:43 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 21:40:41 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Warhammer 40,000: December update – Forces of Chaos]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/moqhz9rf/warhammer-40000-december-update-forces-of-chaos</link>
+            <guid>moqhz9rf</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[There are big updates afoot – see how they’ll impact your armies.]]></description>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="downloads">Downloads</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/40k_chaosupdate-dec08-1-feature-zoc3zcm8yd.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Christmas Countdown 8: Solar Auxilia camouflage for the Horus Heresy: Part 1]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/f1slcgpn/christmas-countdown-8-solar-auxilia-camouflage-for-the-horus-heresy-part-1</link>
+            <guid>f1slcgpn</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Try out new painting guides from the Horus Heresy team.]]></description>
+            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
+            <category domain="painting">Painting</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown8-1-feature-a0kleamwbf.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Warhammer 40,000: December update – Forces of the Imperium]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/xtb6voup/warhammer-40000-december-update-forces-of-the-imperium</link>
+            <guid>xtb6voup</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[There are big updates afoot – see how they’ll impact your armies.]]></description>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="downloads">Downloads</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/40k_impupdate-dec08-1-feature-iqzi5bov5e.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Adeptus Custodes stand proud on Warhammer TV]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/tkf1a4js/the-adeptus-custodes-stand-proud-on-warhammer-tv</link>
+            <guid>tkf1a4js</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[See what’s on Warhammer TV this week.]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/whplus-dec08-1-feature-an0rfc1bzl.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Rumour Engine – 8th of December]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/kwvj8gya/the-rumour-engine-8th-of-december</link>
+            <guid>kwvj8gya</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[What could it be?]]></description>
+            <category domain="rumour-engine">Rumour Engine</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/rumourengine-dec08-1-feature-oj7xqcoksd.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Warhammer 40,000: December Core Rules updates this week]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/1hsti6ax/warhammer-40000-december-core-rules-updates-this-week</link>
@@ -221,60 +274,6 @@ Warhammer Age of Sigmar: Deathmaster is coming in 2027 on PC, PlayStation 5, Xbo
             <category domain="videos">Videos</category>
             <category>videos</category>
             <enclosure url="https://assets.warhammer-community.com/painting_desk02_thumb-5qyhrikynr.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 3: The Sweetest Meat]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/veupcyt7/christmas-countdown-3-the-sweetest-meat</link>
-            <guid>veupcyt7</guid>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Enjoy a free Warhammer Age of Sigmar short story.]]></description>
-            <category domain="ogor-mawtribes">Ogor Mawtribes</category>
-            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
-            <category domain="fiction">Fiction</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdown3-1-feature-px7u6dbon4.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Damned Legionnaires fire into the fray]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/y7ue3ict/damned-legionnaires-fire-into-the-fray</link>
-            <guid>y7ue3ict</guid>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Add the new spectral Space Marines to your army in Warhammer 40,000.]]></description>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="space-marines">Space Marines</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/40k_lotdrules-dec03-1-feature-pwnkd6mkqf.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Inside White Dwarf 531 – A Tale of…EIGHT Warlords?]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/vmjnenme/inside-white-dwarf-531-a-tale-ofeight-warlords</link>
-            <guid>vmjnenme</guid>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Get your first look inside December’s issue of the official Warhammer magazine.]]></description>
-            <category domain="white-dwarf">White Dwarf</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/wd530-nov30-1-feature-unsjckyo2k.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 2: Ogor Mawtribes hear the Warcry]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/3y4yih4e/christmas-countdown-2-ogor-mawtribes-hear-the-warcry</link>
-            <guid>3y4yih4e</guid>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The Ogor Mawtribes bring their hunger to the Warhammer Age of Sigmar skirmish game.]]></description>
-            <category domain="warcry">Warcry</category>
-            <category domain="downloads">Downloads</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdown2-1-feature-xajduzxfpk.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Vote for your Black Library Book of the Year 2026]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/52rpxczv/vote-for-your-black-library-book-of-the-year-2026</link>
-            <guid>52rpxczv</guid>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Which one will you pick?]]></description>
-            <category domain="black-library">Black Library</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/bl_bookoftheyear2026-dec02-1-feature-pwfzwoyycy.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
