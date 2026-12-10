@@ -4,11 +4,35 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Thu, 10 Dec 2026 00:30:08 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 17:45:59 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Christmas Countdown 10: Torch terrain in the Mortal Realms]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/gbjjy5fb/christmas-countdown-10-torch-terrain-in-the-mortal-realms</link>
+            <guid>gbjjy5fb</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Shake up your Warhammer Age of Sigmar game with a new battle tactic card.]]></description>
+            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
+            <category domain="downloads">Downloads</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown10-1-feature-16se4lrhgr.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Battle Report – Seraphon vs Ogor Mawtribes | Warhammer+]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/ibsazkph/battle-report-seraphon-vs-ogor-mawtribes-warhammer</link>
+            <guid>ibsazkph</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Watch all episodes of Battle Report with Warhammer+ right now over at warhammertv.com.
+Not subscribed? Join the ultimate official Warhammer membership and get 12 months for the price of 9 with an annual subscription at WarhammerPlus.com.]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
+            <category domain="videos">Videos</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/battlereport_aos_thumb-honyr1v6ky.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Christmas Countdown 9: Khazalite Holds join Warcry]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/jmrvq56k/christmas-countdown-9-khazalite-holds-join-warcry</link>
@@ -253,26 +277,6 @@
             <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdown4-1-feature-eoqmke5mbp.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The Christmas Countdown Hub]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/ogtgmzmn/the-christmas-countdown-hub</link>
-            <guid>ogtgmzmn</guid>
-            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[All of the festive goodies in one place]]></description>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdownhub-dec04-1-feature-ofgfujziij.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Just Another Kill Team Podcast chat Armageddon]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/1ddtlkam/just-another-kill-team-podcast-chat-armageddon</link>
-            <guid>1ddtlkam</guid>
-            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[We get some top tips on the new Legion of the Damned and Ork Nobz kill teams.]]></description>
-            <category domain="kill-team">Kill Team</category>
-            <category domain="interviews">Interviews</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_inflarma-dec04-1-feature-qj874nicqe.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
