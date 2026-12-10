@@ -4,11 +4,54 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Tue, 08 Dec 2026 21:40:41 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 00:30:08 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Christmas Countdown 9: Khazalite Holds join Warcry]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/jmrvq56k/christmas-countdown-9-khazalite-holds-join-warcry</link>
+            <guid>jmrvq56k</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Mountain hold duardin join in the small-scale skirmish fun.]]></description>
+            <category domain="warcry">Warcry</category>
+            <category domain="downloads">Downloads</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown9-1-feature-uhigzanpev.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Blood Bowl December Update gives Deathrollers and dashing knights new life]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/0yv5odwz/blood-bowl-december-update-gives-deathrollers-and-dashing-knights-new-life</link>
+            <guid>0yv5odwz</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[It’s time for another update and FAQ]]></description>
+            <category domain="blood-bowl">Blood Bowl</category>
+            <category domain="downloads">Downloads</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/bb_update-dec09-2-share-afpx3te94z.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Warhammer 40,000 Balance Update]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/hinyh1uu/update-to-the-warhammer-40000-rules-site</link>
+            <guid>hinyh1uu</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The Munitorum Field Manual is changing]]></description>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/40k_update-dec09-1-feature-t8lqvxob1f.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Warhammer 40,000: December update – Xenos armies]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/zc6wtedd/warhammer-40000-december-update-xenos-armies</link>
+            <guid>zc6wtedd</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[There are big updates afoot – see how they’ll impact your armies.]]></description>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="downloads">Downloads</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/40k_xenosupdate-dec09-1-feature-9syrzhcevv.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Warhammer 40,000: December update – Forces of Chaos]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/moqhz9rf/warhammer-40000-december-update-forces-of-chaos</link>
@@ -230,50 +273,6 @@
             <category domain="interviews">Interviews</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_inflarma-dec04-1-feature-qj874nicqe.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Shake up your games with Kill Team Approved Ops 2026]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/kgxjgcwa/shake-up-your-games-with-kill-team-approved-ops-2026</link>
-            <guid>kgxjgcwa</guid>
-            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Get a first look at new missions and rules.]]></description>
-            <category domain="kill-team">Kill Team</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/kt_approps-dec04-1-feature-ljlk2kdwtx.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Warhammer art through the years: Armageddon and the Legion of the Damned]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/nma5xjay/warhammer-art-through-the-years-armageddon-and-the-legion-of-the-damned</link>
-            <guid>nma5xjay</guid>
-            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[We’ve headed back to the notorious planet for some classic artwork.]]></description>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/armageddonart-dec04-1-feature-ttw8nqd4nn.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Warhammer Age of Sigmar: Deathmaster – KILL-SLAYS Trailer]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/dcfnvuus/warhammer-age-of-sigmar-deathmaster-kill-slays-trailer</link>
-            <guid>dcfnvuus</guid>
-            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[As a cunning Skaven assassin, Vihneek must use every trick at his disposal to survive and eliminate his targets. Sneak past enemies undetected, strike from the shadows and, when stealth is no longer an option, unleash a brutal assault as a last resort. 
-This new gameplay trailer puts Vihneek’s lethal side in the spotlight, showcasing his deadly arsenal, environmental opportunities and ruthless combat skills.
-Warhammer Age of Sigmar: Deathmaster is coming in 2027 on PC, PlayStation 5, Xbox Series X|S & Nintendo Switch 2.]]></description>
-            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
-            <category domain="videos">Videos</category>
-            <category domain="video-games">Video Games</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/deathmaster_trailer_thumbnail_16_9-kjlijvkljy.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Painting Desk: Albert Moreto Font – Part Two | Warhammer+]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/vbvzng2t/painting-desk-alberto-moreto-font-part-two-warhammer</link>
-            <guid>vbvzng2t</guid>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="videos">Videos</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/painting_desk02_thumb-5qyhrikynr.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
