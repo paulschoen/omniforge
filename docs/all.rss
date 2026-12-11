@@ -4,11 +4,22 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Thu, 10 Dec 2026 17:45:59 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 08:55:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Revealed! First Warhammer Secret Level Season Two Teaser Trailer]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/hju3op58/revealed-first-warhammer-secret-level-season-two-teaser-trailer</link>
+            <guid>hju3op58</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[New animation, coming to Prime Video summer 2027]]></description>
+            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
+            <category domain="animations">Animations</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/warcom-1-feature-koeaial1ts.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Christmas Countdown 10: Torch terrain in the Mortal Realms]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/gbjjy5fb/christmas-countdown-10-torch-terrain-in-the-mortal-realms</link>
@@ -265,18 +276,6 @@ Not subscribed? Join the ultimate official Warhammer membership and get 12 month
             <category domain="videos">Videos</category>
             <category>videos</category>
             <enclosure url="https://assets.warhammer-community.com/worldchamps_thumbnail-lgggluvio6.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 4: Herald of the Horned Rat extract]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/7igu68li/christmas-countdown-4-herald-of-the-horned-rat-extract</link>
-            <guid>7igu68li</guid>
-            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Enjoy a free chapter from the new Warhammer Age of Sigmar book, yes-yes!]]></description>
-            <category domain="black-library">Black Library</category>
-            <category domain="skaven">Skaven</category>
-            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdown4-1-feature-eoqmke5mbp.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
