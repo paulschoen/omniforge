@@ -4,11 +4,65 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Fri, 11 Dec 2026 08:55:54 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 02:12:03 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Astartes II Final Trailer]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/p88et8ju/astartes-ii-coming-next-week-official-trailer</link>
+            <guid>p88et8ju</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="animations">Animations</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="space-marines">Space Marines</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/1-feature-c0xiqdvrjq.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Chaos and Stormcast painting inspired by the new Secret Level trailer]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/kpgjducz/chaos-and-stormcast-painting-inspired-by-the-new-secret-level-trailer</link>
+            <guid>kpgjducz</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Battle-worn guides for your Age of Sigmar miniatures]]></description>
+            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
+            <category domain="stormcast-eternals">Stormcast Eternals</category>
+            <category domain="slaves-to-darkness">Slaves to Darkness</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/1-feature-ydmt1hcyfy.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Christmas Countdown 11: Art from the Old World]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/j4q9px8w/christmas-countdown-11-art-from-the-old-world</link>
+            <guid>j4q9px8w</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Stunning artwork showing Bretonnian knights invading the Land of the Dead.]]></description>
+            <category domain="warhammer-the-old-world">Warhammer: The Old World</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown11-1-feature-imftvzf63p.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Incredible eBooks and audiobooks at an incredible price]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/ntlohuwh/black-library-live-ebook-and-audiobook-limited-time-offer</link>
+            <guid>ntlohuwh</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Can’t make it to Warhammer World? Join the celebration wherever you are.]]></description>
+            <category domain="black-library">Black Library</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/warcom-feat-xmpwsja4sl.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Take part in France’s first ever Warhammer Open in 2027]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/dhvnjm8b/take-part-in-frances-first-ever-warhammer-open-in-2027</link>
+            <guid>dhvnjm8b</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The epic Warhammer event series heads to Marseille.]]></description>
+            <category domain="events">Events</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/whopen_marseille-dec11-1-feature-kk00qjbkzc.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Revealed! First Warhammer Secret Level Season Two Teaser Trailer]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/hju3op58/revealed-first-warhammer-secret-level-season-two-teaser-trailer</link>
@@ -219,63 +273,6 @@ Not subscribed? Join the ultimate official Warhammer membership and get 12 month
             <category domain="warhammer-plus">Warhammer Plus</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/sundaypreview-dec06-1-feature-4m3jrmcn0p.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 6: An Endless Spells update]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/qgljrhcp/christmas-countdown-6-an-endless-spells-update</link>
-            <guid>qgljrhcp</guid>
-            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Breathe new life into your arcane manifestations.]]></description>
-            <category domain="downloads">Downloads</category>
-            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdown6-1-feature-3onnhytmnk.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[World Championships of Warhammer 2026: LIVE UPDATES]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/ctf4bmro/world-championships-of-warhammer-2026-live-updates</link>
-            <guid>ctf4bmro</guid>
-            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Follow along with all of the action from Warhammer's ultimate tournament in Barcelona]]></description>
-            <category domain="world-championships-of-warhammer">World Championships of Warhammer</category>
-            <category domain="events">Events</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/worldchamps2026_liveblog-dec03-1-feature-5che6l5zr4.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Saturday Pre-orders – Head behind enemy lines on Armageddon]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/ol3lyoln/saturday-pre-orders-head-behind-enemy-lines-on-armageddon</link>
-            <guid>ol3lyoln</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Grab new Kill Team pre-orders and a selection of classic kits.]]></description>
-            <category domain="kill-team">Kill Team</category>
-            <category domain="blood-bowl">Blood Bowl</category>
-            <category domain="warhammer-the-old-world">Warhammer: The Old World</category>
-            <category domain="pre-orders">Pre-orders</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/preorders-dec05-1-feature-fjwwnpxzmo.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 5: Ashes of the Imperium extract]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/wihxjoev/christmas-countdown-5-ashes-of-the-imperium-extract</link>
-            <guid>wihxjoev</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Enjoy a free chapter from the first book in the Scouring series.]]></description>
-            <category domain="black-library">Black Library</category>
-            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/xmascountdown5-1-feature-4bxonj1bqd.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[World Championships of Warhammer 2026 – Army Showcase]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/x0gbbzn3/world-championships-of-warhammer-2026-army-showcase</link>
-            <guid>x0gbbzn3</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Get a look at the fantastic armies on display at the World Championships of Warhammer in Barcelona]]></description>
-            <category domain="world-championships-of-warhammer">World Championships of Warhammer</category>
-            <category domain="videos">Videos</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/worldchamps_thumbnail-lgggluvio6.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
