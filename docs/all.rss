@@ -4,11 +4,32 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Sat, 12 Dec 2026 02:12:03 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 17:46:50 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Black Library Live at Warhammer World – All the reveals]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/1l9ywyxl/black-library-live-at-warhammer-world-all-the-reveals</link>
+            <guid>1l9ywyxl</guid>
+            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[New novels from across the worlds of Warhammer.]]></description>
+            <category domain="black-library">Black Library</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/1-feature-dwtvsltd9d.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Christmas Countdown 12: New Armies of Infamy march on the Old World]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/ebcpspqu/christmas-countdown-12-new-armies-of-infamy-march-on-the-old-world</link>
+            <guid>ebcpspqu</guid>
+            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Download free rules for new thematic Battle March forces.]]></description>
+            <category domain="warhammer-the-old-world">Warhammer: The Old World</category>
+            <category domain="downloads">Downloads</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown12-1-feature-4gbtoyb2va.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Astartes II Final Trailer]]></title>
             <link>https://www.warhammer-community.com/en-gb/videos/p88et8ju/astartes-ii-coming-next-week-official-trailer</link>
@@ -251,28 +272,6 @@ Not subscribed? Join the ultimate official Warhammer membership and get 12 month
             <category domain="middle-earth-strategy-battle-game">Middle-earth™ Strategy Battle Game</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/1-feature-q2vjfefs11.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[World Championships of Warhammer 2026 – Round-up]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/4nfyexth/world-championships-of-warhammer-2026-round-up</link>
-            <guid>4nfyexth</guid>
-            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The World Championships of Warhammer 2026 has come to a close. Take a look back at all the action, and see who took the the World Championship title in Warhammer 40,000, Warhammer Age of Sigmar, Kill Team and Warhammer Underworlds in our live blog]]></description>
-            <category domain="world-championships-of-warhammer">World Championships of Warhammer</category>
-            <category domain="videos">Videos</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/world-championships-of-warhammer-round-up-thumbnail-3zvibn6myo.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Sunday Preview – Get ready for Christmas]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/ghmltm2m/sunday-preview-get-ready-for-christmas</link>
-            <guid>ghmltm2m</guid>
-            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[There’s still time to get your Warhammer presents!]]></description>
-            <category domain="sunday-preview">Sunday preview</category>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/sundaypreview-dec06-1-feature-4m3jrmcn0p.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
