@@ -4,11 +4,23 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Sat, 12 Dec 2026 17:46:50 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 01:43:18 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Saturday Pre-orders – Seraphon in-store now]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/bhvrklp4/saturday-pre-orders-seraphon-in-store-now</link>
+            <guid>bhvrklp4</guid>
+            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Enact the Great Plan and visit your local store.]]></description>
+            <category domain="pre-orders">Pre-orders</category>
+            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/preorders-dec12-1-feature-bf6em8e0a8.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Black Library Live at Warhammer World – All the reveals]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/1l9ywyxl/black-library-live-at-warhammer-world-all-the-reveals</link>
@@ -261,17 +273,6 @@ Not subscribed? Join the ultimate official Warhammer membership and get 12 month
             <category domain="legions-imperialis">Legions Imperialis</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/1-feature-k4ycjrh4qu.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[New Warriors of Minas Tirith™ revealed!]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/08u40oai/new-warriors-of-minas-tirithtm-revealed</link>
-            <guid>08u40oai</guid>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Reinforcements are on the way for the defenders of Gondor.]]></description>
-            <category domain="model-reveal">Model Reveal</category>
-            <category domain="middle-earth-strategy-battle-game">Middle-earth™ Strategy Battle Game</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/1-feature-q2vjfefs11.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
