@@ -4,11 +4,47 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Mon, 14 Dec 2026 00:33:22 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 18:35:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Astartes II – Meet the squad: day 1]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/qqa3pdf9/astartes-ii-meet-the-squad-day-1</link>
+            <guid>qqa3pdf9</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Get to know the unit from the Warhammer 40,000 animation.]]></description>
+            <category domain="animations">Animations</category>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="space-marines">Space Marines</category>
+            <category domain="deathwatch">Deathwatch</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart1-dec14-1-feature-wmwpxormen.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Christmas Countdown 14: Hibou Khan: Seeker of Atonement extract]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/o8rymlof/christmas-countdown-14-hibou-khan-seeker-of-atonement-extract</link>
+            <guid>o8rymlof</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Enjoy a free chapter from the recently revealed Horus Heresy novel.]]></description>
+            <category domain="black-library">Black Library</category>
+            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown14-1-feature-2luqrzxjrn.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Let the galaxy burn with classic Chaos Made to Order miniatures]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/d1bx5qb6/let-the-galaxy-burn-with-classic-chaos-made-to-order-miniatures</link>
+            <guid>d1bx5qb6</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The warp opens, and classic Warhammer 40,000 miniatures return via our Made to Order service.]]></description>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="model-reveal">Model Reveal</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/mto_csm-dec14-1-feature-qwhgwy8xbu.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Sunday Preview – Astartes II is nearly here!]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/uvazep7u/sunday-preview-astartes-ii-is-nearly-here</link>
@@ -238,38 +274,6 @@ Not subscribed? Join the ultimate official Warhammer membership and get 12 month
             <category domain="warhammer-plus">Warhammer Plus</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/whplus-dec08-1-feature-an0rfc1bzl.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The Rumour Engine – 8th of December]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/kwvj8gya/the-rumour-engine-8th-of-december</link>
-            <guid>kwvj8gya</guid>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[What could it be?]]></description>
-            <category domain="rumour-engine">Rumour Engine</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/rumourengine-dec08-1-feature-oj7xqcoksd.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Warhammer 40,000: December Core Rules updates this week]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/1hsti6ax/warhammer-40000-december-core-rules-updates-this-week</link>
-            <guid>1hsti6ax</guid>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The December update is coming – here are some of the really important bits.]]></description>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="downloads">Downloads</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/40k_corerulesupdate-dec07-1-feature-yzao0dy9ha.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 7: Throne Questoris extract]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/3izmvmga/christmas-countdown-7-throne-questoris-extract</link>
-            <guid>3izmvmga</guid>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Enjoy a free chapter from the recent Warhammer 40,000 novel.]]></description>
-            <category domain="black-library">Black Library</category>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown7-1-feature-uhbix7mcpb.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
