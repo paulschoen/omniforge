@@ -4,11 +4,33 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Sun, 13 Dec 2026 01:43:18 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 00:33:22 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Sunday Preview – Astartes II is nearly here!]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/uvazep7u/sunday-preview-astartes-ii-is-nearly-here</link>
+            <guid>uvazep7u</guid>
+            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Get your popcorn ready for the latest awesome Warhammer animation.]]></description>
+            <category domain="sunday-preview">Sunday preview</category>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/sundaypreview-dec13-1-feature-vcstmioy0h.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Christmas Countdown 13: The Traveller’s Tumbrel]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/itbcrwxl/christmas-countdown-13-the-travellers-tumbrel</link>
+            <guid>itbcrwxl</guid>
+            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Enjoy a free Warhammer Age of Sigmar short story.]]></description>
+            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
+            <category domain="fiction">Fiction</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown13-1-feature-7jdsoigjim.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Saturday Pre-orders – Seraphon in-store now]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/bhvrklp4/saturday-pre-orders-seraphon-in-store-now</link>
@@ -248,31 +270,6 @@ Not subscribed? Join the ultimate official Warhammer membership and get 12 month
             <category domain="warhammer-40000">Warhammer 40,000</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown7-1-feature-uhbix7mcpb.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[REVEALED – New Officio Assassinorum agents sighted]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/qzu0l9zw/revealed-new-officio-assassinorum-agents-sighted</link>
-            <guid>qzu0l9zw</guid>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[A deadly duo emerges from the shadows.]]></description>
-            <category domain="model-reveal">Model Reveal</category>
-            <category domain="imperial-agents">Imperial Agents</category>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="black-library">Black Library</category>
-            <category domain="warhammer-world">Warhammer World</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/1-feature-3ayc06rln1.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[New edition of Legions Imperialis makes epic-scale warfare even more epic]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/7ac1tz0x/new-edition-of-legions-imperialis-makes-epic-scale-warfare-even-more-epic</link>
-            <guid>7ac1tz0x</guid>
-            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Get your first look at the new core set for Legions Imperialis second edition.]]></description>
-            <category domain="model-reveal">Model Reveal</category>
-            <category domain="legions-imperialis">Legions Imperialis</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/1-feature-k4ycjrh4qu.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
