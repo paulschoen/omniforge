@@ -4,11 +4,45 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Mon, 14 Dec 2026 18:35:25 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 15:17:27 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Astartes II – Meet the Squad: Day 2]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/usko9wv5/astartes-ii-meet-the-squad-day-2</link>
+            <guid>usko9wv5</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Get to know the unit from the Warhammer 40,000 animation.]]></description>
+            <category domain="animations">Animations</category>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="space-marines">Space Marines</category>
+            <category domain="deathwatch">Deathwatch</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart1-dec14-1-feature-iieamiqi9e.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Astartes II ready to make its debut on Warhammer TV]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/jlqnjkyy/astartes-ii-ready-to-make-its-debut-on-warhammer-tv</link>
+            <guid>jlqnjkyy</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The action-packed Warhammer 40,000 animation Astartes II is released this week!]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/whplus-dec15-1-feature-egmaxkjmwd.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Rumour Engine – 15th of December]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/l1ko06rq/the-rumour-engine-15th-of-december</link>
+            <guid>l1ko06rq</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[What could it be?]]></description>
+            <category domain="rumour-engine">Rumour Engine</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/rumourengine-dec15-1-feature-wx3lfkyont.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Astartes II – Meet the squad: day 1]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/qqa3pdf9/astartes-ii-meet-the-squad-day-1</link>
@@ -242,38 +276,6 @@ Not subscribed? Join the ultimate official Warhammer membership and get 12 month
             <category domain="downloads">Downloads</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/40k_chaosupdate-dec08-1-feature-zoc3zcm8yd.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 8: Solar Auxilia camouflage for the Horus Heresy: Part 1]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/f1slcgpn/christmas-countdown-8-solar-auxilia-camouflage-for-the-horus-heresy-part-1</link>
-            <guid>f1slcgpn</guid>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Try out new painting guides from the Horus Heresy team.]]></description>
-            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
-            <category domain="painting">Painting</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown8-1-feature-a0kleamwbf.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Warhammer 40,000: December update – Forces of the Imperium]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/xtb6voup/warhammer-40000-december-update-forces-of-the-imperium</link>
-            <guid>xtb6voup</guid>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[There are big updates afoot – see how they’ll impact your armies.]]></description>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="downloads">Downloads</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/40k_impupdate-dec08-1-feature-iqzi5bov5e.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The Adeptus Custodes stand proud on Warhammer TV]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/tkf1a4js/the-adeptus-custodes-stand-proud-on-warhammer-tv</link>
-            <guid>tkf1a4js</guid>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[See what’s on Warhammer TV this week.]]></description>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/whplus-dec08-1-feature-an0rfc1bzl.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
