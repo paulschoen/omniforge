@@ -4,11 +4,59 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Wed, 16 Dec 2026 04:38:43 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 19:18:40 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Christmas Countdown 16: Warcry rules updates]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/ek6csb5t/christmas-countdown-16-warcry-rules-updates</link>
+            <guid>ek6csb5t</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Download the latest rules for the Mortal Realms skirmish game.]]></description>
+            <category domain="downloads">Downloads</category>
+            <category domain="warcry">Warcry</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown16-1-feature-dfbekavvnv.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Astartes II – Meet the Squad: Day 3]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/xzqfrvn6/astartes-ii-meet-the-squad-day-3</link>
+            <guid>xzqfrvn6</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Get to know the unit from the Warhammer 40,000 animation.]]></description>
+            <category domain="animations">Animations</category>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="space-marines">Space Marines</category>
+            <category domain="deathwatch">Deathwatch</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart3-dec16-1-feature-kge5kjatzc.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Warhammer Age of Sigmar – Quarterly Battlescroll updates]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/csvvmz8l/warhammer-age-of-sigmar-quarterly-battlescroll-updates</link>
+            <guid>csvvmz8l</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Take a look at the latest changes in the Mortal Realms.]]></description>
+            <category domain="downloads">Downloads</category>
+            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/aos_update-dec16-1-feature-741ysi94pq.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Scribes and Scriveners – Chris Wraight]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/nig4s62c/scribes-and-scriveners-chris-wraight</link>
+            <guid>nig4s62c</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[We sit down with fan-favourite author Chris Wraight to discuss Ashes of the Imperium, the first entry in The Scouring series, and how he brought this little-explored period of Imperial history to life.]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="black-library">Black Library</category>
+            <category domain="videos">Videos</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/image-hkwhofuuha.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Christmas Countdown 15: Solar Auxilia camouflage for the Horus Heresy part 2]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/yk5w7nif/christmas-countdown-15-solar-auxilia-camouflage-for-the-horus-heresy-part-2</link>
@@ -232,49 +280,6 @@ Not subscribed? Join the ultimate official Warhammer membership and get 12 month
             <category domain="videos">Videos</category>
             <category>videos</category>
             <enclosure url="https://assets.warhammer-community.com/battlereport_aos_thumb-honyr1v6ky.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 9: Khazalite Holds join Warcry]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/jmrvq56k/christmas-countdown-9-khazalite-holds-join-warcry</link>
-            <guid>jmrvq56k</guid>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Mountain hold duardin join in the small-scale skirmish fun.]]></description>
-            <category domain="warcry">Warcry</category>
-            <category domain="downloads">Downloads</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown9-1-feature-uhigzanpev.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Blood Bowl December Update gives Deathrollers and dashing knights new life]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/0yv5odwz/blood-bowl-december-update-gives-deathrollers-and-dashing-knights-new-life</link>
-            <guid>0yv5odwz</guid>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[It’s time for another update and FAQ]]></description>
-            <category domain="blood-bowl">Blood Bowl</category>
-            <category domain="downloads">Downloads</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/bb_update-dec09-2-share-afpx3te94z.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The Warhammer 40,000 Balance Update]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/hinyh1uu/update-to-the-warhammer-40000-rules-site</link>
-            <guid>hinyh1uu</guid>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The Munitorum Field Manual is changing]]></description>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/40k_update-dec09-1-feature-t8lqvxob1f.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Warhammer 40,000: December update – Xenos armies]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/zc6wtedd/warhammer-40000-december-update-xenos-armies</link>
-            <guid>zc6wtedd</guid>
-            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[There are big updates afoot – see how they’ll impact your armies.]]></description>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="downloads">Downloads</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/40k_xenosupdate-dec09-1-feature-9syrzhcevv.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
