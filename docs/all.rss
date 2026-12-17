@@ -4,11 +4,57 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Thu, 17 Dec 2026 09:19:08 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 16:11:58 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Christmas Countdown 17: New Armies of Infamy for the Ravening Hordes]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/omagiasl/christmas-countdown-17-new-armies-of-infamy-for-the-ravening-hordes</link>
+            <guid>omagiasl</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Bring doom and destruction to Warhammer: The Old World with thematic new Battle March forces.]]></description>
+            <category domain="downloads">Downloads</category>
+            <category domain="warhammer-the-old-world">Warhammer: The Old World</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown17-1-feature-9bkmhpnmad.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Armies of Renown – Harmony in Grand Cathay]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/4kzb8q44/armies-of-renown-harmony-in-grand-cathay</link>
+            <guid>4kzb8q44</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Warhammer: The Old World makes its Armies of Renown debut! Black Library's Rhuairidh James joins Ed to show off his vast Grand Cathay collection and share some valuable advice on batch painting, wrangling a large army, and more.]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="warhammer-the-old-world">Warhammer: The Old World</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/thumb_aor_grand_cathay-x0o3j5ernj.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Astartes II – Meet the Squad: Day 4]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/bzyq7wno/astartes-ii-meet-the-squad-day-4</link>
+            <guid>bzyq7wno</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Get to know the unit from the Warhammer 40,000 animation.]]></description>
+            <category domain="animations">Animations</category>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="space-marines">Space Marines</category>
+            <category domain="deathwatch">Deathwatch</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart4-dec17-1-feature-mxkji6uqe7.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Congratulations to the 2026 Warhammer Heroes winners]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/za7wcyna/congratulations-to-the-2026-warhammer-heroes-winners</link>
+            <guid>za7wcyna</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Celebrating this year’s paragons of Warhammer positivity.]]></description>
+            <category domain="warhammer-heroes">Warhammer Heroes</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/whheroes2026_winners-dec17-1-feature-b4ouu9os28.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Christmas Countdown 16: Warcry rules updates]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/ek6csb5t/christmas-countdown-16-warcry-rules-updates</link>
@@ -235,48 +281,6 @@
             <category domain="black-library">Black Library</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/warcom-feat-xmpwsja4sl.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Take part in France’s first ever Warhammer Open in 2027]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/dhvnjm8b/take-part-in-frances-first-ever-warhammer-open-in-2027</link>
-            <guid>dhvnjm8b</guid>
-            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The epic Warhammer event series heads to Marseille.]]></description>
-            <category domain="events">Events</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/whopen_marseille-dec11-1-feature-kk00qjbkzc.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Revealed! First Warhammer Secret Level Season Two Teaser Trailer]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/hju3op58/revealed-first-warhammer-secret-level-season-two-teaser-trailer</link>
-            <guid>hju3op58</guid>
-            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[New animation, coming to Prime Video summer 2027]]></description>
-            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
-            <category domain="animations">Animations</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/warcom-1-feature-koeaial1ts.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Armies of Renown: Clans Moulder]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/rpdqb1hu/armies-of-renown-clans-moulder</link>
-            <guid>rpdqb1hu</guid>
-            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="videos">Videos</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/image-koacqa3sad.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 10: Torch terrain in the Mortal Realms]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/gbjjy5fb/christmas-countdown-10-torch-terrain-in-the-mortal-realms</link>
-            <guid>gbjjy5fb</guid>
-            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Shake up your Warhammer Age of Sigmar game with a new battle tactic card.]]></description>
-            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
-            <category domain="downloads">Downloads</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown10-1-feature-16se4lrhgr.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
