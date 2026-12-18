@@ -4,11 +4,36 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Thu, 17 Dec 2026 17:42:46 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 16:02:06 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Christmas Countdown 18: Wolves of Norsca extract]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/8wsufpta/christmas-countdown-18-wolves-of-norsca-extract</link>
+            <guid>8wsufpta</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Enjoy a free chapter from the next Warhammer: The Old World novel.]]></description>
+            <category domain="black-library">Black Library</category>
+            <category domain="warhammer-the-old-world">Warhammer: The Old World</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown18-1-feature-vxqhgcgsfm.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Astartes II – Meet the Squad: Day 5]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/kbzpi7yr/astartes-ii-meet-the-squad-day-5</link>
+            <guid>kbzpi7yr</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Get to know the unit from the Warhammer 40,000 animation.]]></description>
+            <category domain="animations">Animations</category>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="space-marines">Space Marines</category>
+            <category domain="deathwatch">Deathwatch</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart5-dec18-1-feature-jjndnjtvxu.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Da Red Gobbo’s Christmas Blind Buy Bonanza is now live!]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/39sj3cvq/da-red-gobbos-christmas-blind-buy-bonanza</link>
@@ -259,28 +284,6 @@
             <category domain="space-marines">Space Marines</category>
             <category>videos</category>
             <enclosure url="https://assets.warhammer-community.com/1-feature-c0xiqdvrjq.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Chaos and Stormcast painting inspired by the new Secret Level trailer]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/kpgjducz/chaos-and-stormcast-painting-inspired-by-the-new-secret-level-trailer</link>
-            <guid>kpgjducz</guid>
-            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Battle-worn guides for your Age of Sigmar miniatures]]></description>
-            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
-            <category domain="stormcast-eternals">Stormcast Eternals</category>
-            <category domain="slaves-to-darkness">Slaves to Darkness</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/1-feature-ydmt1hcyfy.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 11: Art from the Old World]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/j4q9px8w/christmas-countdown-11-art-from-the-old-world</link>
-            <guid>j4q9px8w</guid>
-            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Stunning artwork showing Bretonnian knights invading the Land of the Dead.]]></description>
-            <category domain="warhammer-the-old-world">Warhammer: The Old World</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown11-1-feature-imftvzf63p.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
