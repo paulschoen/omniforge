@@ -4,11 +4,23 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Fri, 18 Dec 2026 20:26:39 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 16:34:24 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Christmas Countdown 19 – Wallpapers from Astartes II]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii</link>
+            <guid>zr8mnkhr</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Get some awesome artwork for your screen.]]></description>
+            <category domain="downloads">Downloads</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/astartes2wallpapers-dec19-1-feature-qthwnlelyk.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Astartes II – Part 2 Coming Soon!]]></title>
             <link>https://www.warhammer-community.com/en-gb/videos/b8jrmikg/astartes-ii-part-2-coming-soon-warhammer</link>
@@ -274,16 +286,6 @@
             <category domain="warhammer-40000">Warhammer 40,000</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/preorders-dec12-1-feature-bf6em8e0a8.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Black Library Live at Warhammer World – All the reveals]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/1l9ywyxl/black-library-live-at-warhammer-world-all-the-reveals</link>
-            <guid>1l9ywyxl</guid>
-            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[New novels from across the worlds of Warhammer.]]></description>
-            <category domain="black-library">Black Library</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/1-feature-dwtvsltd9d.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
