@@ -4,11 +4,22 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Sat, 19 Dec 2026 16:34:24 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 19:28:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Saturday Pre-orders – The Red Terror burrows into store]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/d4chephp/saturday-pre-orders-the-red-terror-burrows-into-store</link>
+            <guid>d4chephp</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Grab the latest Kill Team releases in-store today.]]></description>
+            <category domain="pre-orders">Pre-orders</category>
+            <category domain="kill-team">Kill Team</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/preorders-dec19-1-feature-y76d37xo9g.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Christmas Countdown 19 – Wallpapers from Astartes II]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/zr8mnkhr/christmas-countdown-19-wallpapers-from-astartes-ii</link>
@@ -274,18 +285,6 @@
             <category domain="fiction">Fiction</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown13-1-feature-7jdsoigjim.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Saturday Pre-orders – Seraphon in-store now]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/bhvrklp4/saturday-pre-orders-seraphon-in-store-now</link>
-            <guid>bhvrklp4</guid>
-            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Enact the Great Plan and visit your local store.]]></description>
-            <category domain="pre-orders">Pre-orders</category>
-            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/preorders-dec12-1-feature-bf6em8e0a8.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
