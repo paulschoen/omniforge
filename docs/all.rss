@@ -4,11 +4,22 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Sat, 19 Dec 2026 19:28:15 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 16:54:24 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Christmas Countdown 20: The Winter Gods]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/tyyaosm4/christmas-countdown-20-the-winter-gods</link>
+            <guid>tyyaosm4</guid>
+            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Enjoy a free Warhammer Age of Sigmar short story.]]></description>
+            <category domain="fiction">Fiction</category>
+            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown20-1-feature-metbort2io.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Saturday Pre-orders – The Red Terror burrows into store]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/d4chephp/saturday-pre-orders-the-red-terror-burrows-into-store</link>
@@ -274,17 +285,6 @@
             <category domain="warhammer-plus">Warhammer Plus</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/sundaypreview-dec13-1-feature-vcstmioy0h.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 13: The Traveller’s Tumbrel]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/itbcrwxl/christmas-countdown-13-the-travellers-tumbrel</link>
-            <guid>itbcrwxl</guid>
-            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Enjoy a free Warhammer Age of Sigmar short story.]]></description>
-            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
-            <category domain="fiction">Fiction</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/xmascountdown13-1-feature-7jdsoigjim.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
