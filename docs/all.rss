@@ -4,11 +4,25 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Sun, 20 Dec 2026 16:54:24 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 19:44:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Sunday Preview – The Seeker Elite strike from the shadows]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/x6ca6vsf/sunday-preview-the-seeker-elite-strike-from-the-shadows</link>
+            <guid>x6ca6vsf</guid>
+            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[New elite infantry for the Legiones Astartes spearhead next week’s pre-orders.]]></description>
+            <category domain="sunday-preview">Sunday preview</category>
+            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="black-library">Black Library</category>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/sundaypreview-dec20-1-feature-rc6phbxhrr.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Christmas Countdown 20: The Winter Gods]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/tyyaosm4/christmas-countdown-20-the-winter-gods</link>
@@ -274,17 +288,6 @@
             <category domain="model-reveal">Model Reveal</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/mto_csm-dec14-1-feature-qwhgwy8xbu.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Sunday Preview – Astartes II is nearly here!]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/uvazep7u/sunday-preview-astartes-ii-is-nearly-here</link>
-            <guid>uvazep7u</guid>
-            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Get your popcorn ready for the latest awesome Warhammer animation.]]></description>
-            <category domain="sunday-preview">Sunday preview</category>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/sundaypreview-dec13-1-feature-vcstmioy0h.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
