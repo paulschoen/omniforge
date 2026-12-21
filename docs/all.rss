@@ -4,11 +4,22 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Sun, 20 Dec 2026 19:44:36 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 14:19:41 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[New plastic Javelin Land Speeders swoop into the Horus Heresy]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/qed6k3lc/new-plastic-javelin-land-speeders-swoop-into-the-horus-heresy</link>
+            <guid>qed6k3lc</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Get your first look at the new Legiones Astartes kit for the Age of Darkness.]]></description>
+            <category domain="model-reveal">Model Reveal</category>
+            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_javelinreveal-dec21-1-feature-n8qwzabn49.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Sunday Preview – The Seeker Elite strike from the shadows]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/x6ca6vsf/sunday-preview-the-seeker-elite-strike-from-the-shadows</link>
@@ -277,17 +288,6 @@
             <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown14-1-feature-2luqrzxjrn.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Let the galaxy burn with classic Chaos Made to Order miniatures]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/d1bx5qb6/let-the-galaxy-burn-with-classic-chaos-made-to-order-miniatures</link>
-            <guid>d1bx5qb6</guid>
-            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The warp opens, and classic Warhammer 40,000 miniatures return via our Made to Order service.]]></description>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="model-reveal">Model Reveal</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/mto_csm-dec14-1-feature-qwhgwy8xbu.png" length="0" type="image/png"/>
         </item>
     </channel>
 </rss>
