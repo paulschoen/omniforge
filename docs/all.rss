@@ -4,11 +4,45 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Mon, 21 Dec 2026 14:19:41 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 19:38:58 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Dirge of Morkai | Space Wolves | Warhammer 40,000]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/3ntl6rst/dirge-of-morkai-space-wolves-warhammer-40000</link>
+            <guid>3ntl6rst</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA["Return to ice, until the Wolftime calls..."
+The Space Wolves honour their dead with Fenrisian funeral rites in this new animation.]]></description>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="space-wolves">Space Wolves</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/dirge-of-morkai_thumbnail_16x9-ye6pyj1f3o.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Christmas Countdown 21: The Dirge of Morkai]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/wijx44ss/christmas-countdown-21-the-dirge-of-morkai</link>
+            <guid>wijx44ss</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Hear a Fenrisian funeral song.]]></description>
+            <category domain="space-wolves">Space Wolves</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/1-feature-lkfdrgx6i3.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Revealed: 2026 Boxing Day miniatures]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/8rf8idu2/revealed-2026-boxing-day-miniatures</link>
+            <guid>8rf8idu2</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Get your hands on two incredible models, in-store this festive season.]]></description>
+            <category domain="model-reveal">Model Reveal</category>
+            <category domain="store-news">Store News</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/boxdayminis-dec14-1-feature-xgshkwunsy.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[New plastic Javelin Land Speeders swoop into the Horus Heresy]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/qed6k3lc/new-plastic-javelin-land-speeders-swoop-into-the-horus-heresy</link>
@@ -253,41 +287,6 @@
             <category domain="warhammer-plus">Warhammer Plus</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/whplus-dec15-1-feature-egmaxkjmwd.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The Rumour Engine – 15th of December]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/l1ko06rq/the-rumour-engine-15th-of-december</link>
-            <guid>l1ko06rq</guid>
-            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[What could it be?]]></description>
-            <category domain="rumour-engine">Rumour Engine</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/rumourengine-dec15-1-feature-wx3lfkyont.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Astartes II – Meet the squad: day 1]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/qqa3pdf9/astartes-ii-meet-the-squad-day-1</link>
-            <guid>qqa3pdf9</guid>
-            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Get to know the unit from the Warhammer 40,000 animation.]]></description>
-            <category domain="animations">Animations</category>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="space-marines">Space Marines</category>
-            <category domain="deathwatch">Deathwatch</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart1-dec14-1-feature-wmwpxormen.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 14: Hibou Khan: Seeker of Atonement extract]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/o8rymlof/christmas-countdown-14-hibou-khan-seeker-of-atonement-extract</link>
-            <guid>o8rymlof</guid>
-            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Enjoy a free chapter from the recently revealed Horus Heresy novel.]]></description>
-            <category domain="black-library">Black Library</category>
-            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown14-1-feature-2luqrzxjrn.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
