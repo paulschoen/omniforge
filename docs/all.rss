@@ -4,11 +4,31 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Mon, 21 Dec 2026 19:38:58 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 13:32:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Watch the final part of Astartes II in just two days]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/qvob8cze/watch-the-final-part-of-astartes-ii-in-just-two-days</link>
+            <guid>qvob8cze</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A look ahead at this week’s upcoming Warhammer TV episodes.]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/whplus-dec22-1-feature_new-cyhjzyzerx.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Rumour Engine – 22nd of December]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/t5yikvr3/the-rumour-engine-22nd-of-december</link>
+            <guid>t5yikvr3</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[What could it be?]]></description>
+            <category domain="rumour-engine">Rumour Engine</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/rumourengine-dec22-1-feature-gxqafz0dwp.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Dirge of Morkai | Space Wolves | Warhammer 40,000]]></title>
             <link>https://www.warhammer-community.com/en-gb/videos/3ntl6rst/dirge-of-morkai-space-wolves-warhammer-40000</link>
@@ -263,30 +283,6 @@ The Space Wolves honour their dead with Fenrisian funeral rites in this new anim
             <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown15-1-feature-xmddfqnjdw.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Astartes II – Meet the Squad: Day 2]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/usko9wv5/astartes-ii-meet-the-squad-day-2</link>
-            <guid>usko9wv5</guid>
-            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Get to know the unit from the Warhammer 40,000 animation.]]></description>
-            <category domain="animations">Animations</category>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="space-marines">Space Marines</category>
-            <category domain="deathwatch">Deathwatch</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart1-dec14-1-feature-iieamiqi9e.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Astartes II ready to make its debut on Warhammer TV]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/jlqnjkyy/astartes-ii-ready-to-make-its-debut-on-warhammer-tv</link>
-            <guid>jlqnjkyy</guid>
-            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The action-packed Warhammer 40,000 animation Astartes II is released this week!]]></description>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/whplus-dec15-1-feature-egmaxkjmwd.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
