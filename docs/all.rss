@@ -4,11 +4,33 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Tue, 22 Dec 2026 13:32:15 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 17:21:03 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Christmas Countdown 22: The Necromunda timeline]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/w0vkmadm/christmas-countdown-22-the-necromunda-timeline</link>
+            <guid>w0vkmadm</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Catch up with the history of the infamous planet.]]></description>
+            <category domain="downloads">Downloads</category>
+            <category domain="necromunda">Necromunda</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/xmascountdown22-1-feature-fgqws1szmd.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Astartes II: Into the space hulk]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/mo2i7wdq/astartes-ii-into-the-space-hulk</link>
+            <guid>mo2i7wdq</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A look at the environments in the new Warhammer 40,000 animation.]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="animations">Animations</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/astartes2_locations-dec22-1-feature-yyreurdfof.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Watch the final part of Astartes II in just two days]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/qvob8cze/watch-the-final-part-of-astartes-ii-in-just-two-days</link>
@@ -261,28 +283,6 @@ The Space Wolves honour their dead with Fenrisian funeral rites in this new anim
             <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/aos_update-dec16-1-feature-741ysi94pq.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Scribes and Scriveners – Chris Wraight]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/nig4s62c/scribes-and-scriveners-chris-wraight</link>
-            <guid>nig4s62c</guid>
-            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[We sit down with fan-favourite author Chris Wraight to discuss Ashes of the Imperium, the first entry in The Scouring series, and how he brought this little-explored period of Imperial history to life.]]></description>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="black-library">Black Library</category>
-            <category domain="videos">Videos</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/image-hkwhofuuha.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 15: Solar Auxilia camouflage for the Horus Heresy part 2]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/yk5w7nif/christmas-countdown-15-solar-auxilia-camouflage-for-the-horus-heresy-part-2</link>
-            <guid>yk5w7nif</guid>
-            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Try out new painting guides from the Horus Heresy team.]]></description>
-            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown15-1-feature-xmddfqnjdw.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
