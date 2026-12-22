@@ -4,11 +4,22 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Tue, 22 Dec 2026 17:21:03 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 20:42:44 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Loremasters – Legion of the Damned]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/4v3ttpsi/loremasters-legion-of-the-damned</link>
+            <guid>4v3ttpsi</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[This week, Loremasters delves into the mysterious origins of these spectral Space Marines. Are they the remnants of a long lost Chapter, vengeful wraiths from an age past, or something far more sinister?]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="videos">Videos</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/loremasters_thumb-gz9tggqzfc.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Christmas Countdown 22: The Necromunda timeline]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/w0vkmadm/christmas-countdown-22-the-necromunda-timeline</link>
@@ -272,17 +283,6 @@ The Space Wolves honour their dead with Fenrisian funeral rites in this new anim
             <category domain="deathwatch">Deathwatch</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart3-dec16-1-feature-kge5kjatzc.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Warhammer Age of Sigmar – Quarterly Battlescroll updates]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/csvvmz8l/warhammer-age-of-sigmar-quarterly-battlescroll-updates</link>
-            <guid>csvvmz8l</guid>
-            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Take a look at the latest changes in the Mortal Realms.]]></description>
-            <category domain="downloads">Downloads</category>
-            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/aos_update-dec16-1-feature-741ysi94pq.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
