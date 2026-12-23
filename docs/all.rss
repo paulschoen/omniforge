@@ -4,11 +4,23 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Wed, 23 Dec 2026 16:58:39 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 18:42:06 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Battle Report – Robert Rath's Revenge]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/szxejx37/battle-report-robert-raths-revenge</link>
+            <guid>szxejx37</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[After his previous a hard fought showing, Black Library author Robert Rath returns at the head of his Necrons army. In this custom scenario, Trazyn the infinite finds himself beset by vengeful occupants of his exhibits which have been released by his arch-nemesis, Orikan the Diviner. Can he overcome their fury and preserve his precious archive of wonders?]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="videos">Videos</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/battle_report_social_23-12_thumb-evf4yyjojq.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Christmas Countdown 23: Carcharodons: Grey Harvest extract]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/fbhfq1fh/christmas-countdown-23-carcharodons-grey-harvest-extract</link>
@@ -268,20 +280,6 @@ The Space Wolves honour their dead with Fenrisian funeral rites in this new anim
             <category domain="warhammer-the-old-world">Warhammer: The Old World</category>
             <category>videos</category>
             <enclosure url="https://assets.warhammer-community.com/thumb_aor_grand_cathay-x0o3j5ernj.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Astartes II – Meet the Squad: Day 4]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/bzyq7wno/astartes-ii-meet-the-squad-day-4</link>
-            <guid>bzyq7wno</guid>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Get to know the unit from the Warhammer 40,000 animation.]]></description>
-            <category domain="animations">Animations</category>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="space-marines">Space Marines</category>
-            <category domain="deathwatch">Deathwatch</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart4-dec17-1-feature-mxkji6uqe7.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
