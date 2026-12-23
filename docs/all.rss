@@ -4,11 +4,45 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Tue, 22 Dec 2026 20:42:44 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 16:58:39 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Christmas Countdown 23: Carcharodons: Grey Harvest extract]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/fbhfq1fh/christmas-countdown-23-carcharodons-grey-harvest-extract</link>
+            <guid>fbhfq1fh</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Follow the brutal Space Marines into action in an extract from a forthcoming novel.]]></description>
+            <category domain="black-library">Black Library</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="space-marines">Space Marines</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/xmascountdown23-1-feature-hw4w1vkdae.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[A new Warhammer animation – and YOU decide who’s in it]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/9wshzkwp/a-new-warhammer-animation-and-you-decide-whos-in-it</link>
+            <guid>9wshzkwp</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Warhammer+ subscribers get to have a say on who they want to see.]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="animations">Animations</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/whplus_subchoice-dec23-1-feature-lqfw24z0kh.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Return to Tallarn with the new Journal Tactica]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/f85xplor/return-to-tallarn-with-the-new-journal-tactica</link>
+            <guid>f85xplor</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The Warhammer: The Horus Heresy Studio chats about the new rules supplement.]]></description>
+            <category domain="downloads">Downloads</category>
+            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_botp2-dec23-1-feature-qyqzt1j9vj.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Loremasters – Legion of the Damned]]></title>
             <link>https://www.warhammer-community.com/en-gb/videos/4v3ttpsi/loremasters-legion-of-the-damned</link>
@@ -248,41 +282,6 @@ The Space Wolves honour their dead with Fenrisian funeral rites in this new anim
             <category domain="deathwatch">Deathwatch</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart4-dec17-1-feature-mxkji6uqe7.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Congratulations to the 2026 Warhammer Heroes winners]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/za7wcyna/congratulations-to-the-2026-warhammer-heroes-winners</link>
-            <guid>za7wcyna</guid>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Celebrating this year’s paragons of Warhammer positivity.]]></description>
-            <category domain="warhammer-heroes">Warhammer Heroes</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/whheroes2026_winners-dec17-1-feature-b4ouu9os28.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 16: Warcry rules updates]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/ek6csb5t/christmas-countdown-16-warcry-rules-updates</link>
-            <guid>ek6csb5t</guid>
-            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Download the latest rules for the Mortal Realms skirmish game.]]></description>
-            <category domain="downloads">Downloads</category>
-            <category domain="warcry">Warcry</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown16-1-feature-dfbekavvnv.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Astartes II – Meet the Squad: Day 3]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/xzqfrvn6/astartes-ii-meet-the-squad-day-3</link>
-            <guid>xzqfrvn6</guid>
-            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Get to know the unit from the Warhammer 40,000 animation.]]></description>
-            <category domain="animations">Animations</category>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="space-marines">Space Marines</category>
-            <category domain="deathwatch">Deathwatch</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart3-dec16-1-feature-kge5kjatzc.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
