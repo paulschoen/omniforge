@@ -4,11 +4,22 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Thu, 24 Dec 2026 16:58:30 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 21:48:11 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Watch part 2 of Astartes II right now]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/gfpguv7w/watch-part-2-of-astartes-ii-right-now</link>
+            <guid>gfpguv7w</guid>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The animation’s epic conclusion is here.]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="animations">Animations</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/astartes2ep2_watchnow-date24-1-feature-bpq81hh6oa.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Christmas Countdown 24: Cult of Sacrifice extract]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/frio6btl/christmas-countdown-24-cult-of-sacrifice-extract</link>
@@ -269,16 +280,6 @@ The Space Wolves honour their dead with Fenrisian funeral rites in this new anim
             <category domain="deathwatch">Deathwatch</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart5-dec18-1-feature-jjndnjtvxu.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Da Red Gobbo’s Christmas Blind Buy Bonanza is now live!]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/39sj3cvq/da-red-gobbos-christmas-blind-buy-bonanza</link>
-            <guid>39sj3cvq</guid>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Grab mystery character kits at a special price.]]></description>
-            <category domain="store-news">Store News</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/blindbuy-warcom-feat-ffljf0gc0z.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
