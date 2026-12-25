@@ -4,11 +4,35 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Thu, 24 Dec 2026 21:48:11 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 16:58:03 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Make it a classic kit Christmas with Made to Orders]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/hwnozk1h/make-it-a-classic-kit-christmas-with-made-to-orders</link>
+            <guid>hwnozk1h</guid>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Grab Daemons, the Legion of the Damned, and fan-favourite novels.]]></description>
+            <category domain="pre-orders">Pre-orders</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="black-library">Black Library</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/xmas_mto-dec25-1-feature-dihp0ldb6t.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Christmas Day Reveal – The Warhound Titan, now in plastic]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/lhed7nqy/christmas-day-reveal-the-warhound-titan-now-in-plastic</link>
+            <guid>lhed7nqy</guid>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[See the largest plastic Warhammer miniature ever.]]></description>
+            <category domain="model-reveal">Model Reveal</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/1-feature-qjh3kjl4ue.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Watch part 2 of Astartes II right now]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/gfpguv7w/watch-part-2-of-astartes-ii-right-now</link>
@@ -255,31 +279,6 @@ The Space Wolves honour their dead with Fenrisian funeral rites in this new anim
             <category domain="warhammer-40000">Warhammer 40,000</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/astartes2_watchnow-date18-1-feature-aiugsalawx.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 18: Wolves of Norsca extract]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/8wsufpta/christmas-countdown-18-wolves-of-norsca-extract</link>
-            <guid>8wsufpta</guid>
-            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Enjoy a free chapter from the next Warhammer: The Old World novel.]]></description>
-            <category domain="black-library">Black Library</category>
-            <category domain="warhammer-the-old-world">Warhammer: The Old World</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown18-1-feature-vxqhgcgsfm.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Astartes II – Meet the Squad: Day 5]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/kbzpi7yr/astartes-ii-meet-the-squad-day-5</link>
-            <guid>kbzpi7yr</guid>
-            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Get to know the unit from the Warhammer 40,000 animation.]]></description>
-            <category domain="animations">Animations</category>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="space-marines">Space Marines</category>
-            <category domain="deathwatch">Deathwatch</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart5-dec18-1-feature-jjndnjtvxu.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
