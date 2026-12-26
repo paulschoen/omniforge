@@ -4,11 +4,23 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Fri, 25 Dec 2026 16:58:03 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 19:58:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Saturday Pre-orders – Hunt your next target with the Seeker Elite]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/seqiro1m/saturday-pre-orders-hunt-your-next-target-with-the-seeker-elite</link>
+            <guid>seqiro1m</guid>
+            <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[New pre-orders land for Warhammer: The Horus Heresy.]]></description>
+            <category domain="pre-orders">Pre-orders</category>
+            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
+            <category domain="black-library">Black Library</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/preorders-dec26-1-feature-u17o0tzmo3.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Make it a classic kit Christmas with Made to Orders]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/hwnozk1h/make-it-a-classic-kit-christmas-with-made-to-orders</link>
@@ -267,18 +279,6 @@ The Space Wolves honour their dead with Fenrisian funeral rites in this new anim
             <category domain="warhammer-40000">Warhammer 40,000</category>
             <category>videos</category>
             <enclosure url="https://assets.warhammer-community.com/astartesii_raaction-dec18-3-igstory-wzvxvlcch2.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Watch Astartes II on Warhammer TV right now]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now</link>
-            <guid>jpg4yvfa</guid>
-            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The Warhammer 40,000 animation is out – go and watch it!]]></description>
-            <category domain="animations">Animations</category>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/astartes2_watchnow-date18-1-feature-aiugsalawx.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
