@@ -4,11 +4,27 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Sat, 26 Dec 2026 19:58:15 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 19:28:35 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Sunday Preview – Even more epic warfare with Legions Imperialis]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/bjyfj8bc/sunday-preview-even-more-epic-warfare-with-legions-imperialis</link>
+            <guid>bjyfj8bc</guid>
+            <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[See next week’s pre-orders for Legions Imperialis, Kill Team, and the Middle-earth Strategy Battle Game.]]></description>
+            <category domain="sunday-preview">Sunday preview</category>
+            <category domain="legions-imperialis">Legions Imperialis</category>
+            <category domain="kill-team">Kill Team</category>
+            <category domain="middle-earth-strategy-battle-game">Middle-earth™ Strategy Battle Game</category>
+            <category domain="white-dwarf">White Dwarf</category>
+            <category domain="black-library">Black Library</category>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/sundaypreview-dec27-1-feature-esjimnvjp5.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Saturday Pre-orders – Hunt your next target with the Seeker Elite]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/seqiro1m/saturday-pre-orders-hunt-your-next-target-with-the-seeker-elite</link>
@@ -268,17 +284,6 @@ The Space Wolves honour their dead with Fenrisian funeral rites in this new anim
             <category domain="warhammer-plus">Warhammer Plus</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/astartes2wallpapers-dec19-1-feature-qthwnlelyk.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Astartes II – Part 2 Coming Soon!]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/b8jrmikg/astartes-ii-part-2-coming-soon-warhammer</link>
-            <guid>b8jrmikg</guid>
-            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-            <category domain="space-marines">Space Marines</category>
-            <category domain="deathwatch">Deathwatch</category>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/astartesii_raaction-dec18-3-igstory-wzvxvlcch2.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
