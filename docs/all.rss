@@ -4,11 +4,42 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Mon, 28 Dec 2026 20:31:04 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 14:54:37 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Brainboyz try to remember what happened in 2026 on Warhammer TV]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/msgcdocx/brainboyz-try-to-remember-what-happened-in-2026-on-warhammer-tv</link>
+            <guid>msgcdocx</guid>
+            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Plus authors, painting, and the final cut of Astartes II.]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/whplus-dec29-1-feature-t7ixrhme7m.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Designers’ notes: Legions Imperialis 2nd edition]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/zjfl0zui/designers-notes-legions-imperialis-2nd-edition</link>
+            <guid>zjfl0zui</guid>
+            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[See what’s changing in epic-scale Age of Darkness battles.]]></description>
+            <category domain="legions-imperialis">Legions Imperialis</category>
+            <category domain="interviews">Interviews</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/li_newgame-dec29-1-feature-wxcpvshedp.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Rumour Engine – 29th of December]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/k1w263cc/the-rumour-engine-29th-of-december</link>
+            <guid>k1w263cc</guid>
+            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[What could it be?]]></description>
+            <category domain="rumour-engine">Rumour Engine</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/rumourengine-dec29-1-feature-jzzwrcvub9.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Celebrate store anniversaries in 2027 with incredible new miniatures]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/s7y6kzjk/celebrate-store-anniversaries-in-2027-with-incredible-new-miniatures</link>
@@ -245,42 +276,6 @@ The Space Wolves honour their dead with Fenrisian funeral rites in this new anim
             <category domain="store-news">Store News</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/boxdayminis-dec14-1-feature-xgshkwunsy.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[New plastic Javelin Land Speeders swoop into the Horus Heresy]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/qed6k3lc/new-plastic-javelin-land-speeders-swoop-into-the-horus-heresy</link>
-            <guid>qed6k3lc</guid>
-            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Get your first look at the new Legiones Astartes kit for the Age of Darkness.]]></description>
-            <category domain="model-reveal">Model Reveal</category>
-            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_javelinreveal-dec21-1-feature-n8qwzabn49.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Sunday Preview – The Seeker Elite strike from the shadows]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/x6ca6vsf/sunday-preview-the-seeker-elite-strike-from-the-shadows</link>
-            <guid>x6ca6vsf</guid>
-            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[New elite infantry for the Legiones Astartes spearhead next week’s pre-orders.]]></description>
-            <category domain="sunday-preview">Sunday preview</category>
-            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="black-library">Black Library</category>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/sundaypreview-dec20-1-feature-rc6phbxhrr.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 20: The Winter Gods]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/tyyaosm4/christmas-countdown-20-the-winter-gods</link>
-            <guid>tyyaosm4</guid>
-            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Enjoy a free Warhammer Age of Sigmar short story.]]></description>
-            <category domain="fiction">Fiction</category>
-            <category domain="warhammer-age-of-sigmar">Warhammer Age of Sigmar</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/xmascountdown20-1-feature-metbort2io.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
