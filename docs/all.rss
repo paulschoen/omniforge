@@ -4,11 +4,20 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Tue, 29 Dec 2026 14:54:37 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 21:46:07 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Scribes and Scriveners – John French]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/nmcrejhz/scribes-and-scriveners-john-french</link>
+            <guid>nmcrejhz</guid>
+            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/scribe&scriveners_thumb_28-12-ltblpzs2eh.jpeg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Brainboyz try to remember what happened in 2026 on Warhammer TV]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/msgcdocx/brainboyz-try-to-remember-what-happened-in-2026-on-warhammer-tv</link>
@@ -265,17 +274,6 @@ The Space Wolves honour their dead with Fenrisian funeral rites in this new anim
             <category domain="warhammer-40000">Warhammer 40,000</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/1-feature-lkfdrgx6i3.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Revealed: 2026 Boxing Day miniatures]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/8rf8idu2/revealed-2026-boxing-day-miniatures</link>
-            <guid>8rf8idu2</guid>
-            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Get your hands on two incredible models, in-store this festive season.]]></description>
-            <category domain="model-reveal">Model Reveal</category>
-            <category domain="store-news">Store News</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/boxdayminis-dec14-1-feature-xgshkwunsy.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
