@@ -4,11 +4,42 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Wed, 30 Dec 2026 13:43:20 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 17:24:24 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Inside White Dwarf 532 – The Legion of the Damned Return]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/njrcff2c/inside-white-dwarf-532-the-legion-of-the-damned-return</link>
+            <guid>njrcff2c</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Get your first look inside January’s issue of the official Warhammer magazine.]]></description>
+            <category domain="white-dwarf">White Dwarf</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/wd532-dec30-1-feature-iad3oz1ani.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[2026 In Miniatures | Warhammer+]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/sen19yxk/2026-in-miniatures-warhammer</link>
+            <guid>sen19yxk</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Look back on an incredible 12 months in the Warhammer hobby with the Warhammer Yearbook 2026 – only available with a Warhammer+ subscription.]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="videos">Videos</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/thumbnail_16x9-c7f9myqhe1.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[2026 In Miniatures]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/vglbz6gf/2026-in-miniatures</link>
+            <guid>vglbz6gf</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Look back on an incredible 12 months in the Warhammer hobby with the Warhammer Yearbook 2026 – only available with a Warhammer+ subscription.]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/thumbnail_16x9-c7f9myqhe1.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Defend or destroy Gondor™ with this new Middle-earth™ supplement]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/3lrvczp0/defend-or-destroy-gondortm-with-this-new-middle-earthtm-supplement</link>
@@ -241,38 +272,6 @@
             <category domain="animations">Animations</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/astartes2_locations-dec22-1-feature-yyreurdfof.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Watch the final part of Astartes II in just two days]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/qvob8cze/watch-the-final-part-of-astartes-ii-in-just-two-days</link>
-            <guid>qvob8cze</guid>
-            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[A look ahead at this week’s upcoming Warhammer TV episodes.]]></description>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/whplus-dec22-1-feature_new-cyhjzyzerx.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The Rumour Engine – 22nd of December]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/t5yikvr3/the-rumour-engine-22nd-of-december</link>
-            <guid>t5yikvr3</guid>
-            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[What could it be?]]></description>
-            <category domain="rumour-engine">Rumour Engine</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/rumourengine-dec22-1-feature-gxqafz0dwp.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Dirge of Morkai | Space Wolves | Warhammer 40,000]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/3ntl6rst/dirge-of-morkai-space-wolves-warhammer-40000</link>
-            <guid>3ntl6rst</guid>
-            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA["Return to ice, until the Wolftime calls..."
-The Space Wolves honour their dead with Fenrisian funeral rites in this new animation.]]></description>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="space-wolves">Space Wolves</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/dirge-of-morkai_thumbnail_16x9-ye6pyj1f3o.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
