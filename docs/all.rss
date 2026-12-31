@@ -4,11 +4,55 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Wed, 30 Dec 2026 17:24:24 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 13:56:56 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[REVEALED: New T’au Empire Reinforcements Sighted | Warhammer 40,000]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/eyeldg8e/revealed-new-tau-empire-reinforcements-sighted-warhammer-40000</link>
+            <guid>eyeldg8e</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A slew of new battlesuit units have been revealed for the T'au Empire, including Shas'va Kavash, also known as Supreme Commander Flameblade, and LOADS more.]]></description>
+            <category domain="model-reveal">Model Reveal</category>
+            <category domain="tau-empire">T'au Empire</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/t-au-empire-reveal-thumbnails-16x9-5i3dmlmaqu.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[New T’au Empire Supreme Commander spearheads the Great Expansion]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/jcdkabik/new-tau-empire-supreme-commander-spearheads-the-great-expansion</link>
+            <guid>jcdkabik</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[New battlesuits, updated classics, and more revealed for Warhammer 40,000.]]></description>
+            <category domain="model-reveal">Model Reveal</category>
+            <category domain="tau-empire">T'au Empire</category>
+            <category domain="warhammer-40000">Warhammer 40,000</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/1-feature02-irwensqpu4.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[A Huge Year for Warhammer+]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/mppgyr4g/a-huge-year-for-warhammer</link>
+            <guid>mppgyr4g</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[2026 was BIG. Tell us your favourite moments in the comments, and look closely for a glimpse of what's coming in 2027.]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/whplus2027_thumbnail_16x9-okzth2mc5t.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[A Huge Year for Warhammer+]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/ejgejubb/a-huge-year-for-warhammer</link>
+            <guid>ejgejubb</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[2026 was BIG. Tell us your favourite moments in the comments, and look closely for a glimpse of what's coming in 2027.]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/whplus2027_thumbnail_16x9-okzth2mc5t.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Inside White Dwarf 532 – The Legion of the Damned Return]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/njrcff2c/inside-white-dwarf-532-the-legion-of-the-damned-return</link>
@@ -228,50 +272,6 @@
             <category domain="animations">Animations</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/whplus_subchoice-dec23-1-feature-lqfw24z0kh.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Return to Tallarn with the new Journal Tactica]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/f85xplor/return-to-tallarn-with-the-new-journal-tactica</link>
-            <guid>f85xplor</guid>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The Warhammer: The Horus Heresy Studio chats about the new rules supplement.]]></description>
-            <category domain="downloads">Downloads</category>
-            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_botp2-dec23-1-feature-qyqzt1j9vj.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Loremasters – Legion of the Damned]]></title>
-            <link>https://www.warhammer-community.com/en-gb/videos/4v3ttpsi/loremasters-legion-of-the-damned</link>
-            <guid>4v3ttpsi</guid>
-            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[This week, Loremasters delves into the mysterious origins of these spectral Space Marines. Are they the remnants of a long lost Chapter, vengeful wraiths from an age past, or something far more sinister?]]></description>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="videos">Videos</category>
-            <category>videos</category>
-            <enclosure url="https://assets.warhammer-community.com/loremasters_thumb-gz9tggqzfc.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 22: The Necromunda timeline]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/w0vkmadm/christmas-countdown-22-the-necromunda-timeline</link>
-            <guid>w0vkmadm</guid>
-            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Catch up with the history of the infamous planet.]]></description>
-            <category domain="downloads">Downloads</category>
-            <category domain="necromunda">Necromunda</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/xmascountdown22-1-feature-fgqws1szmd.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Astartes II: Into the space hulk]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/mo2i7wdq/astartes-ii-into-the-space-hulk</link>
-            <guid>mo2i7wdq</guid>
-            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[A look at the environments in the new Warhammer 40,000 animation.]]></description>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="animations">Animations</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/astartes2_locations-dec22-1-feature-yyreurdfof.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
