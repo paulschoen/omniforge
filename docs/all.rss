@@ -4,11 +4,31 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Thu, 31 Dec 2026 13:56:56 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 17:39:27 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Brainboyz – End of Year Special: 2026]]></title>
+            <link>https://www.warhammer-community.com/en-gb/videos/e63uen5q/brainboyz-end-of-year-special-2026</link>
+            <guid>e63uen5q</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[In this special end-of-year quiz, our Warhammer masterminds test their memories of all of the incredible reveals and releases from 2026, answering questions to earn points and bragging rights. Play along at home – can you outsmart da Brainboyz? Watch it now – only with Warhammer+]]></description>
+            <category domain="warhammer-plus">Warhammer Plus</category>
+            <category domain="videos">Videos</category>
+            <category>videos</category>
+            <enclosure url="https://assets.warhammer-community.com/thumb-31-12-ewedebqvzl.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Warhammer Miniature of the Year 2026 – The winners revealed]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/ziurtrih/warhammer-miniature-of-the-year-2026-the-winners-revealed</link>
+            <guid>ziurtrih</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Take a look at your top picks from 2026.]]></description>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/moty_results-dec31-1-feature-zizvnvxbfq.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[REVEALED: New T’au Empire Reinforcements Sighted | Warhammer 40,000]]></title>
             <link>https://www.warhammer-community.com/en-gb/videos/eyeldg8e/revealed-new-tau-empire-reinforcements-sighted-warhammer-40000</link>
@@ -249,29 +269,6 @@
             <category domain="videos">Videos</category>
             <category>videos</category>
             <enclosure url="https://assets.warhammer-community.com/battle_report_social_23-12_thumb-evf4yyjojq.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Countdown 23: Carcharodons: Grey Harvest extract]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/fbhfq1fh/christmas-countdown-23-carcharodons-grey-harvest-extract</link>
-            <guid>fbhfq1fh</guid>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Follow the brutal Space Marines into action in an extract from a forthcoming novel.]]></description>
-            <category domain="black-library">Black Library</category>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="space-marines">Space Marines</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/xmascountdown23-1-feature-hw4w1vkdae.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[A new Warhammer animation – and YOU decide who’s in it]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/9wshzkwp/a-new-warhammer-animation-and-you-decide-whos-in-it</link>
-            <guid>9wshzkwp</guid>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Warhammer+ subscribers get to have a say on who they want to see.]]></description>
-            <category domain="warhammer-plus">Warhammer Plus</category>
-            <category domain="animations">Animations</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/whplus_subchoice-dec23-1-feature-lqfw24z0kh.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
