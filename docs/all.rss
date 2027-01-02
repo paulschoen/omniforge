@@ -4,11 +4,26 @@
         <title>Warhammer 40k Community RSS Feed</title>
         <link>https://www.warhammer-community.com/en-gb</link>
         <description>Latest intelligence reports from the Warhammer Community</description>
-        <lastBuildDate>Fri, 01 Jan 2027 17:51:24 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 19:54:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Games Workshop</copyright>
+        <item>
+            <title><![CDATA[Saturday Pre-orders – epic battles in the Age of Darkness]]></title>
+            <link>https://www.warhammer-community.com/en-gb/articles/lbfkl75i/saturday-pre-orders-epic-battles-in-the-age-of-darkness</link>
+            <guid>lbfkl75i</guid>
+            <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[Get the new edition of Legions Imperialis, along with the latest releases for Kill Team.]]></description>
+            <category domain="pre-orders">Pre-orders</category>
+            <category domain="legions-imperialis">Legions Imperialis</category>
+            <category domain="kill-team">Kill Team</category>
+            <category domain="middle-earth-strategy-battle-game">Middle-earth™ Strategy Battle Game</category>
+            <category domain="white-dwarf">White Dwarf</category>
+            <category domain="black-library">Black Library</category>
+            <category>articles</category>
+            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/preorders-jan02-1-feature-9v1yhtirxw.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[Classic Khorne kits return via Made to Order]]></title>
             <link>https://www.warhammer-community.com/en-gb/articles/zzgepo5l/classic-khorne-kits-return-via-made-to-order</link>
@@ -257,18 +272,6 @@
             <category domain="black-library">Black Library</category>
             <category>articles</category>
             <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/xmas_mto-dec25-1-feature-dihp0ldb6t.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Christmas Day Reveal – The Warhound Titan, now in plastic]]></title>
-            <link>https://www.warhammer-community.com/en-gb/articles/lhed7nqy/christmas-day-reveal-the-warhound-titan-now-in-plastic</link>
-            <guid>lhed7nqy</guid>
-            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[See the largest plastic Warhammer miniature ever.]]></description>
-            <category domain="model-reveal">Model Reveal</category>
-            <category domain="warhammer-40000">Warhammer 40,000</category>
-            <category domain="warhammer-the-horus-heresy">Warhammer: The Horus Heresy</category>
-            <category>articles</category>
-            <enclosure url="https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/1-feature-qjh3kjl4ue.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
